@@ -1,0 +1,5922 @@
+{
+  "success": true,
+  "scraper": {
+    "slug": "pokemon-pokedex",
+    "aliases": [
+      "pokemon-db",
+      "pokedex-national"
+    ],
+    "name": "Pokémon National Pokédex",
+    "description": "Scrapes Pokémon Database for complete Pokédex entries including dex number, forms, hotlinked images, types, and base stat totals.",
+    "uiPath": "/projects/scraper/pokemon-pokedex.html",
+    "endpoint": "/api/scraper/pokemon-pokedex",
+    "filePrefix": "pokemon-national-pokedex",
+    "defaultLimit": 250,
+    "maxLimit": 2000,
+    "defaultCategory": "all-with-stats",
+    "source": "https://pokemondb.net/pokedex/national",
+    "apiExamplePath": "/api/scraper/pokemon-pokedex?category=all-with-stats&limit=250",
+    "categories": [
+      {
+        "slug": "all-with-stats",
+        "label": "All Pokémon (with base stats)",
+        "description": "Complete Pokémon list from Pokémon Database with forms, images, types, and base stats."
+      }
+    ]
+  },
+  "category": {
+    "slug": "all-with-stats",
+    "label": "All Pokémon (with base stats)",
+    "description": "Complete Pokémon list from Pokémon Database with forms, images, types, and base stats."
+  },
+  "source": "https://pokemondb.net/pokedex/national",
+  "scrapedAt": "2026-04-10T11:12:59.727Z",
+  "totalAvailable": 1219,
+  "count": 250,
+  "data": [
+    {
+      "dexNumber": 1,
+      "dexNumberFormatted": "#0001",
+      "name": "Bulbasaur",
+      "form": null,
+      "displayName": "Bulbasaur",
+      "slug": "bulbasaur",
+      "detailUrl": "https://pokemondb.net/pokedex/bulbasaur",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/001.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/bulbasaur.avif",
+      "stats": {
+        "total": 318,
+        "hp": 45,
+        "attack": 49,
+        "defense": 49,
+        "specialAttack": 65,
+        "specialDefense": 65,
+        "speed": 45
+      }
+    },
+    {
+      "dexNumber": 2,
+      "dexNumberFormatted": "#0002",
+      "name": "Ivysaur",
+      "form": null,
+      "displayName": "Ivysaur",
+      "slug": "ivysaur",
+      "detailUrl": "https://pokemondb.net/pokedex/ivysaur",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/002.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/ivysaur.avif",
+      "stats": {
+        "total": 405,
+        "hp": 60,
+        "attack": 62,
+        "defense": 63,
+        "specialAttack": 80,
+        "specialDefense": 80,
+        "speed": 60
+      }
+    },
+    {
+      "dexNumber": 3,
+      "dexNumberFormatted": "#0003",
+      "name": "Venusaur",
+      "form": null,
+      "displayName": "Venusaur",
+      "slug": "venusaur",
+      "detailUrl": "https://pokemondb.net/pokedex/venusaur",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/003.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/venusaur.avif",
+      "stats": {
+        "total": 525,
+        "hp": 80,
+        "attack": 82,
+        "defense": 83,
+        "specialAttack": 100,
+        "specialDefense": 100,
+        "speed": 80
+      }
+    },
+    {
+      "dexNumber": 3,
+      "dexNumberFormatted": "#0003",
+      "name": "Venusaur",
+      "form": "Mega Venusaur",
+      "displayName": "Venusaur (Mega Venusaur)",
+      "slug": "venusaur",
+      "detailUrl": "https://pokemondb.net/pokedex/venusaur",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/003-Mega.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/venusaur-mega.avif",
+      "stats": {
+        "total": 625,
+        "hp": 80,
+        "attack": 100,
+        "defense": 123,
+        "specialAttack": 122,
+        "specialDefense": 120,
+        "speed": 80
+      }
+    },
+    {
+      "dexNumber": 4,
+      "dexNumberFormatted": "#0004",
+      "name": "Charmander",
+      "form": null,
+      "displayName": "Charmander",
+      "slug": "charmander",
+      "detailUrl": "https://pokemondb.net/pokedex/charmander",
+      "types": [
+        "Fire"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/004.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/charmander.avif",
+      "stats": {
+        "total": 309,
+        "hp": 39,
+        "attack": 52,
+        "defense": 43,
+        "specialAttack": 60,
+        "specialDefense": 50,
+        "speed": 65
+      }
+    },
+    {
+      "dexNumber": 5,
+      "dexNumberFormatted": "#0005",
+      "name": "Charmeleon",
+      "form": null,
+      "displayName": "Charmeleon",
+      "slug": "charmeleon",
+      "detailUrl": "https://pokemondb.net/pokedex/charmeleon",
+      "types": [
+        "Fire"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/005.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/charmeleon.avif",
+      "stats": {
+        "total": 405,
+        "hp": 58,
+        "attack": 64,
+        "defense": 58,
+        "specialAttack": 80,
+        "specialDefense": 65,
+        "speed": 80
+      }
+    },
+    {
+      "dexNumber": 6,
+      "dexNumberFormatted": "#0006",
+      "name": "Charizard",
+      "form": null,
+      "displayName": "Charizard",
+      "slug": "charizard",
+      "detailUrl": "https://pokemondb.net/pokedex/charizard",
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/006.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/charizard.avif",
+      "stats": {
+        "total": 534,
+        "hp": 78,
+        "attack": 84,
+        "defense": 78,
+        "specialAttack": 109,
+        "specialDefense": 85,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 6,
+      "dexNumberFormatted": "#0006",
+      "name": "Charizard",
+      "form": "Mega Charizard X",
+      "displayName": "Charizard (Mega Charizard X)",
+      "slug": "charizard",
+      "detailUrl": "https://pokemondb.net/pokedex/charizard",
+      "types": [
+        "Fire",
+        "Dragon"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/006-Mega-X.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/charizard-mega-x.avif",
+      "stats": {
+        "total": 634,
+        "hp": 78,
+        "attack": 130,
+        "defense": 111,
+        "specialAttack": 130,
+        "specialDefense": 85,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 6,
+      "dexNumberFormatted": "#0006",
+      "name": "Charizard",
+      "form": "Mega Charizard Y",
+      "displayName": "Charizard (Mega Charizard Y)",
+      "slug": "charizard",
+      "detailUrl": "https://pokemondb.net/pokedex/charizard",
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/006-Mega-Y.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/charizard-mega-y.avif",
+      "stats": {
+        "total": 634,
+        "hp": 78,
+        "attack": 104,
+        "defense": 78,
+        "specialAttack": 159,
+        "specialDefense": 115,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 7,
+      "dexNumberFormatted": "#0007",
+      "name": "Squirtle",
+      "form": null,
+      "displayName": "Squirtle",
+      "slug": "squirtle",
+      "detailUrl": "https://pokemondb.net/pokedex/squirtle",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/007.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/squirtle.avif",
+      "stats": {
+        "total": 314,
+        "hp": 44,
+        "attack": 48,
+        "defense": 65,
+        "specialAttack": 50,
+        "specialDefense": 64,
+        "speed": 43
+      }
+    },
+    {
+      "dexNumber": 8,
+      "dexNumberFormatted": "#0008",
+      "name": "Wartortle",
+      "form": null,
+      "displayName": "Wartortle",
+      "slug": "wartortle",
+      "detailUrl": "https://pokemondb.net/pokedex/wartortle",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/008.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/wartortle.avif",
+      "stats": {
+        "total": 405,
+        "hp": 59,
+        "attack": 63,
+        "defense": 80,
+        "specialAttack": 65,
+        "specialDefense": 80,
+        "speed": 58
+      }
+    },
+    {
+      "dexNumber": 9,
+      "dexNumberFormatted": "#0009",
+      "name": "Blastoise",
+      "form": null,
+      "displayName": "Blastoise",
+      "slug": "blastoise",
+      "detailUrl": "https://pokemondb.net/pokedex/blastoise",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/009.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/blastoise.avif",
+      "stats": {
+        "total": 530,
+        "hp": 79,
+        "attack": 83,
+        "defense": 100,
+        "specialAttack": 85,
+        "specialDefense": 105,
+        "speed": 78
+      }
+    },
+    {
+      "dexNumber": 9,
+      "dexNumberFormatted": "#0009",
+      "name": "Blastoise",
+      "form": "Mega Blastoise",
+      "displayName": "Blastoise (Mega Blastoise)",
+      "slug": "blastoise",
+      "detailUrl": "https://pokemondb.net/pokedex/blastoise",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/009-Mega.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/blastoise-mega.avif",
+      "stats": {
+        "total": 630,
+        "hp": 79,
+        "attack": 103,
+        "defense": 120,
+        "specialAttack": 135,
+        "specialDefense": 115,
+        "speed": 78
+      }
+    },
+    {
+      "dexNumber": 10,
+      "dexNumberFormatted": "#0010",
+      "name": "Caterpie",
+      "form": null,
+      "displayName": "Caterpie",
+      "slug": "caterpie",
+      "detailUrl": "https://pokemondb.net/pokedex/caterpie",
+      "types": [
+        "Bug"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/010.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/caterpie.avif",
+      "stats": {
+        "total": 195,
+        "hp": 45,
+        "attack": 30,
+        "defense": 35,
+        "specialAttack": 20,
+        "specialDefense": 20,
+        "speed": 45
+      }
+    },
+    {
+      "dexNumber": 11,
+      "dexNumberFormatted": "#0011",
+      "name": "Metapod",
+      "form": null,
+      "displayName": "Metapod",
+      "slug": "metapod",
+      "detailUrl": "https://pokemondb.net/pokedex/metapod",
+      "types": [
+        "Bug"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/011.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/metapod.avif",
+      "stats": {
+        "total": 205,
+        "hp": 50,
+        "attack": 20,
+        "defense": 55,
+        "specialAttack": 25,
+        "specialDefense": 25,
+        "speed": 30
+      }
+    },
+    {
+      "dexNumber": 12,
+      "dexNumberFormatted": "#0012",
+      "name": "Butterfree",
+      "form": null,
+      "displayName": "Butterfree",
+      "slug": "butterfree",
+      "detailUrl": "https://pokemondb.net/pokedex/butterfree",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/012.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/butterfree.avif",
+      "stats": {
+        "total": 395,
+        "hp": 60,
+        "attack": 45,
+        "defense": 50,
+        "specialAttack": 90,
+        "specialDefense": 80,
+        "speed": 70
+      }
+    },
+    {
+      "dexNumber": 13,
+      "dexNumberFormatted": "#0013",
+      "name": "Weedle",
+      "form": null,
+      "displayName": "Weedle",
+      "slug": "weedle",
+      "detailUrl": "https://pokemondb.net/pokedex/weedle",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/013.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/weedle.avif",
+      "stats": {
+        "total": 195,
+        "hp": 40,
+        "attack": 35,
+        "defense": 30,
+        "specialAttack": 20,
+        "specialDefense": 20,
+        "speed": 50
+      }
+    },
+    {
+      "dexNumber": 14,
+      "dexNumberFormatted": "#0014",
+      "name": "Kakuna",
+      "form": null,
+      "displayName": "Kakuna",
+      "slug": "kakuna",
+      "detailUrl": "https://pokemondb.net/pokedex/kakuna",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/014.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/kakuna.avif",
+      "stats": {
+        "total": 205,
+        "hp": 45,
+        "attack": 25,
+        "defense": 50,
+        "specialAttack": 25,
+        "specialDefense": 25,
+        "speed": 35
+      }
+    },
+    {
+      "dexNumber": 15,
+      "dexNumberFormatted": "#0015",
+      "name": "Beedrill",
+      "form": null,
+      "displayName": "Beedrill",
+      "slug": "beedrill",
+      "detailUrl": "https://pokemondb.net/pokedex/beedrill",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/015.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/beedrill.avif",
+      "stats": {
+        "total": 395,
+        "hp": 65,
+        "attack": 90,
+        "defense": 40,
+        "specialAttack": 45,
+        "specialDefense": 80,
+        "speed": 75
+      }
+    },
+    {
+      "dexNumber": 15,
+      "dexNumberFormatted": "#0015",
+      "name": "Beedrill",
+      "form": "Mega Beedrill",
+      "displayName": "Beedrill (Mega Beedrill)",
+      "slug": "beedrill",
+      "detailUrl": "https://pokemondb.net/pokedex/beedrill",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/015-Mega.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/beedrill-mega.avif",
+      "stats": {
+        "total": 495,
+        "hp": 65,
+        "attack": 150,
+        "defense": 40,
+        "specialAttack": 15,
+        "specialDefense": 80,
+        "speed": 145
+      }
+    },
+    {
+      "dexNumber": 16,
+      "dexNumberFormatted": "#0016",
+      "name": "Pidgey",
+      "form": null,
+      "displayName": "Pidgey",
+      "slug": "pidgey",
+      "detailUrl": "https://pokemondb.net/pokedex/pidgey",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/016.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/pidgey.avif",
+      "stats": {
+        "total": 251,
+        "hp": 40,
+        "attack": 45,
+        "defense": 40,
+        "specialAttack": 35,
+        "specialDefense": 35,
+        "speed": 56
+      }
+    },
+    {
+      "dexNumber": 17,
+      "dexNumberFormatted": "#0017",
+      "name": "Pidgeotto",
+      "form": null,
+      "displayName": "Pidgeotto",
+      "slug": "pidgeotto",
+      "detailUrl": "https://pokemondb.net/pokedex/pidgeotto",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/017.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/pidgeotto.avif",
+      "stats": {
+        "total": 349,
+        "hp": 63,
+        "attack": 60,
+        "defense": 55,
+        "specialAttack": 50,
+        "specialDefense": 50,
+        "speed": 71
+      }
+    },
+    {
+      "dexNumber": 18,
+      "dexNumberFormatted": "#0018",
+      "name": "Pidgeot",
+      "form": null,
+      "displayName": "Pidgeot",
+      "slug": "pidgeot",
+      "detailUrl": "https://pokemondb.net/pokedex/pidgeot",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/018.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/pidgeot.avif",
+      "stats": {
+        "total": 479,
+        "hp": 83,
+        "attack": 80,
+        "defense": 75,
+        "specialAttack": 70,
+        "specialDefense": 70,
+        "speed": 101
+      }
+    },
+    {
+      "dexNumber": 18,
+      "dexNumberFormatted": "#0018",
+      "name": "Pidgeot",
+      "form": "Mega Pidgeot",
+      "displayName": "Pidgeot (Mega Pidgeot)",
+      "slug": "pidgeot",
+      "detailUrl": "https://pokemondb.net/pokedex/pidgeot",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/018-Mega.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/pidgeot-mega.avif",
+      "stats": {
+        "total": 579,
+        "hp": 83,
+        "attack": 80,
+        "defense": 80,
+        "specialAttack": 135,
+        "specialDefense": 80,
+        "speed": 121
+      }
+    },
+    {
+      "dexNumber": 19,
+      "dexNumberFormatted": "#0019",
+      "name": "Rattata",
+      "form": null,
+      "displayName": "Rattata",
+      "slug": "rattata",
+      "detailUrl": "https://pokemondb.net/pokedex/rattata",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/019.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/rattata.avif",
+      "stats": {
+        "total": 253,
+        "hp": 30,
+        "attack": 56,
+        "defense": 35,
+        "specialAttack": 25,
+        "specialDefense": 35,
+        "speed": 72
+      }
+    },
+    {
+      "dexNumber": 19,
+      "dexNumberFormatted": "#0019",
+      "name": "Rattata",
+      "form": "Alolan Rattata",
+      "displayName": "Rattata (Alolan Rattata)",
+      "slug": "rattata",
+      "detailUrl": "https://pokemondb.net/pokedex/rattata",
+      "types": [
+        "Dark",
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/019-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/rattata-alolan.avif",
+      "stats": {
+        "total": 253,
+        "hp": 30,
+        "attack": 56,
+        "defense": 35,
+        "specialAttack": 25,
+        "specialDefense": 35,
+        "speed": 72
+      }
+    },
+    {
+      "dexNumber": 20,
+      "dexNumberFormatted": "#0020",
+      "name": "Raticate",
+      "form": null,
+      "displayName": "Raticate",
+      "slug": "raticate",
+      "detailUrl": "https://pokemondb.net/pokedex/raticate",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/020.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/raticate.avif",
+      "stats": {
+        "total": 413,
+        "hp": 55,
+        "attack": 81,
+        "defense": 60,
+        "specialAttack": 50,
+        "specialDefense": 70,
+        "speed": 97
+      }
+    },
+    {
+      "dexNumber": 20,
+      "dexNumberFormatted": "#0020",
+      "name": "Raticate",
+      "form": "Alolan Raticate",
+      "displayName": "Raticate (Alolan Raticate)",
+      "slug": "raticate",
+      "detailUrl": "https://pokemondb.net/pokedex/raticate",
+      "types": [
+        "Dark",
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/020-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/raticate-alolan.avif",
+      "stats": {
+        "total": 413,
+        "hp": 75,
+        "attack": 71,
+        "defense": 70,
+        "specialAttack": 40,
+        "specialDefense": 80,
+        "speed": 77
+      }
+    },
+    {
+      "dexNumber": 21,
+      "dexNumberFormatted": "#0021",
+      "name": "Spearow",
+      "form": null,
+      "displayName": "Spearow",
+      "slug": "spearow",
+      "detailUrl": "https://pokemondb.net/pokedex/spearow",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/021.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/spearow.avif",
+      "stats": {
+        "total": 262,
+        "hp": 40,
+        "attack": 60,
+        "defense": 30,
+        "specialAttack": 31,
+        "specialDefense": 31,
+        "speed": 70
+      }
+    },
+    {
+      "dexNumber": 22,
+      "dexNumberFormatted": "#0022",
+      "name": "Fearow",
+      "form": null,
+      "displayName": "Fearow",
+      "slug": "fearow",
+      "detailUrl": "https://pokemondb.net/pokedex/fearow",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/022.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/fearow.avif",
+      "stats": {
+        "total": 442,
+        "hp": 65,
+        "attack": 90,
+        "defense": 65,
+        "specialAttack": 61,
+        "specialDefense": 61,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 23,
+      "dexNumberFormatted": "#0023",
+      "name": "Ekans",
+      "form": null,
+      "displayName": "Ekans",
+      "slug": "ekans",
+      "detailUrl": "https://pokemondb.net/pokedex/ekans",
+      "types": [
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/023.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/ekans.avif",
+      "stats": {
+        "total": 288,
+        "hp": 35,
+        "attack": 60,
+        "defense": 44,
+        "specialAttack": 40,
+        "specialDefense": 54,
+        "speed": 55
+      }
+    },
+    {
+      "dexNumber": 24,
+      "dexNumberFormatted": "#0024",
+      "name": "Arbok",
+      "form": null,
+      "displayName": "Arbok",
+      "slug": "arbok",
+      "detailUrl": "https://pokemondb.net/pokedex/arbok",
+      "types": [
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/024.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/arbok.avif",
+      "stats": {
+        "total": 448,
+        "hp": 60,
+        "attack": 95,
+        "defense": 69,
+        "specialAttack": 65,
+        "specialDefense": 79,
+        "speed": 80
+      }
+    },
+    {
+      "dexNumber": 25,
+      "dexNumberFormatted": "#0025",
+      "name": "Pikachu",
+      "form": null,
+      "displayName": "Pikachu",
+      "slug": "pikachu",
+      "detailUrl": "https://pokemondb.net/pokedex/pikachu",
+      "types": [
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/025.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/pikachu.avif",
+      "stats": {
+        "total": 320,
+        "hp": 35,
+        "attack": 55,
+        "defense": 40,
+        "specialAttack": 50,
+        "specialDefense": 50,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 25,
+      "dexNumberFormatted": "#0025",
+      "name": "Pikachu",
+      "form": "Partner Pikachu",
+      "displayName": "Pikachu (Partner Pikachu)",
+      "slug": "pikachu",
+      "detailUrl": "https://pokemondb.net/pokedex/pikachu",
+      "types": [
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/025-Lets-Go.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/pikachu-lets-go.avif",
+      "stats": {
+        "total": 430,
+        "hp": 45,
+        "attack": 80,
+        "defense": 50,
+        "specialAttack": 75,
+        "specialDefense": 60,
+        "speed": 120
+      }
+    },
+    {
+      "dexNumber": 26,
+      "dexNumberFormatted": "#0026",
+      "name": "Raichu",
+      "form": null,
+      "displayName": "Raichu",
+      "slug": "raichu",
+      "detailUrl": "https://pokemondb.net/pokedex/raichu",
+      "types": [
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/026.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/raichu.avif",
+      "stats": {
+        "total": 485,
+        "hp": 60,
+        "attack": 90,
+        "defense": 55,
+        "specialAttack": 90,
+        "specialDefense": 80,
+        "speed": 110
+      }
+    },
+    {
+      "dexNumber": 26,
+      "dexNumberFormatted": "#0026",
+      "name": "Raichu",
+      "form": "Alolan Raichu",
+      "displayName": "Raichu (Alolan Raichu)",
+      "slug": "raichu",
+      "detailUrl": "https://pokemondb.net/pokedex/raichu",
+      "types": [
+        "Electric",
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/026-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/raichu-alolan.avif",
+      "stats": {
+        "total": 485,
+        "hp": 60,
+        "attack": 85,
+        "defense": 50,
+        "specialAttack": 95,
+        "specialDefense": 85,
+        "speed": 110
+      }
+    },
+    {
+      "dexNumber": 27,
+      "dexNumberFormatted": "#0027",
+      "name": "Sandshrew",
+      "form": null,
+      "displayName": "Sandshrew",
+      "slug": "sandshrew",
+      "detailUrl": "https://pokemondb.net/pokedex/sandshrew",
+      "types": [
+        "Ground"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/027.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/sandshrew.avif",
+      "stats": {
+        "total": 300,
+        "hp": 50,
+        "attack": 75,
+        "defense": 85,
+        "specialAttack": 20,
+        "specialDefense": 30,
+        "speed": 40
+      }
+    },
+    {
+      "dexNumber": 27,
+      "dexNumberFormatted": "#0027",
+      "name": "Sandshrew",
+      "form": "Alolan Sandshrew",
+      "displayName": "Sandshrew (Alolan Sandshrew)",
+      "slug": "sandshrew",
+      "detailUrl": "https://pokemondb.net/pokedex/sandshrew",
+      "types": [
+        "Ice",
+        "Steel"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/027-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/sandshrew-alolan.avif",
+      "stats": {
+        "total": 300,
+        "hp": 50,
+        "attack": 75,
+        "defense": 90,
+        "specialAttack": 10,
+        "specialDefense": 35,
+        "speed": 40
+      }
+    },
+    {
+      "dexNumber": 28,
+      "dexNumberFormatted": "#0028",
+      "name": "Sandslash",
+      "form": null,
+      "displayName": "Sandslash",
+      "slug": "sandslash",
+      "detailUrl": "https://pokemondb.net/pokedex/sandslash",
+      "types": [
+        "Ground"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/028.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/sandslash.avif",
+      "stats": {
+        "total": 450,
+        "hp": 75,
+        "attack": 100,
+        "defense": 110,
+        "specialAttack": 45,
+        "specialDefense": 55,
+        "speed": 65
+      }
+    },
+    {
+      "dexNumber": 28,
+      "dexNumberFormatted": "#0028",
+      "name": "Sandslash",
+      "form": "Alolan Sandslash",
+      "displayName": "Sandslash (Alolan Sandslash)",
+      "slug": "sandslash",
+      "detailUrl": "https://pokemondb.net/pokedex/sandslash",
+      "types": [
+        "Ice",
+        "Steel"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/028-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/sandslash-alolan.avif",
+      "stats": {
+        "total": 450,
+        "hp": 75,
+        "attack": 100,
+        "defense": 120,
+        "specialAttack": 25,
+        "specialDefense": 65,
+        "speed": 65
+      }
+    },
+    {
+      "dexNumber": 29,
+      "dexNumberFormatted": "#0029",
+      "name": "Nidoran♀",
+      "form": null,
+      "displayName": "Nidoran♀",
+      "slug": "nidoran-f",
+      "detailUrl": "https://pokemondb.net/pokedex/nidoran-f",
+      "types": [
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/029-F.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/nidoran-f.avif",
+      "stats": {
+        "total": 275,
+        "hp": 55,
+        "attack": 47,
+        "defense": 52,
+        "specialAttack": 40,
+        "specialDefense": 40,
+        "speed": 41
+      }
+    },
+    {
+      "dexNumber": 30,
+      "dexNumberFormatted": "#0030",
+      "name": "Nidorina",
+      "form": null,
+      "displayName": "Nidorina",
+      "slug": "nidorina",
+      "detailUrl": "https://pokemondb.net/pokedex/nidorina",
+      "types": [
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/030.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/nidorina.avif",
+      "stats": {
+        "total": 365,
+        "hp": 70,
+        "attack": 62,
+        "defense": 67,
+        "specialAttack": 55,
+        "specialDefense": 55,
+        "speed": 56
+      }
+    },
+    {
+      "dexNumber": 31,
+      "dexNumberFormatted": "#0031",
+      "name": "Nidoqueen",
+      "form": null,
+      "displayName": "Nidoqueen",
+      "slug": "nidoqueen",
+      "detailUrl": "https://pokemondb.net/pokedex/nidoqueen",
+      "types": [
+        "Poison",
+        "Ground"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/031.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/nidoqueen.avif",
+      "stats": {
+        "total": 505,
+        "hp": 90,
+        "attack": 92,
+        "defense": 87,
+        "specialAttack": 75,
+        "specialDefense": 85,
+        "speed": 76
+      }
+    },
+    {
+      "dexNumber": 32,
+      "dexNumberFormatted": "#0032",
+      "name": "Nidoran♂",
+      "form": null,
+      "displayName": "Nidoran♂",
+      "slug": "nidoran-m",
+      "detailUrl": "https://pokemondb.net/pokedex/nidoran-m",
+      "types": [
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/032-M.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/nidoran-m.avif",
+      "stats": {
+        "total": 273,
+        "hp": 46,
+        "attack": 57,
+        "defense": 40,
+        "specialAttack": 40,
+        "specialDefense": 40,
+        "speed": 50
+      }
+    },
+    {
+      "dexNumber": 33,
+      "dexNumberFormatted": "#0033",
+      "name": "Nidorino",
+      "form": null,
+      "displayName": "Nidorino",
+      "slug": "nidorino",
+      "detailUrl": "https://pokemondb.net/pokedex/nidorino",
+      "types": [
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/033.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/nidorino.avif",
+      "stats": {
+        "total": 365,
+        "hp": 61,
+        "attack": 72,
+        "defense": 57,
+        "specialAttack": 55,
+        "specialDefense": 55,
+        "speed": 65
+      }
+    },
+    {
+      "dexNumber": 34,
+      "dexNumberFormatted": "#0034",
+      "name": "Nidoking",
+      "form": null,
+      "displayName": "Nidoking",
+      "slug": "nidoking",
+      "detailUrl": "https://pokemondb.net/pokedex/nidoking",
+      "types": [
+        "Poison",
+        "Ground"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/034.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/nidoking.avif",
+      "stats": {
+        "total": 505,
+        "hp": 81,
+        "attack": 102,
+        "defense": 77,
+        "specialAttack": 85,
+        "specialDefense": 75,
+        "speed": 85
+      }
+    },
+    {
+      "dexNumber": 35,
+      "dexNumberFormatted": "#0035",
+      "name": "Clefairy",
+      "form": null,
+      "displayName": "Clefairy",
+      "slug": "clefairy",
+      "detailUrl": "https://pokemondb.net/pokedex/clefairy",
+      "types": [
+        "Fairy"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/035.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/clefairy.avif",
+      "stats": {
+        "total": 323,
+        "hp": 70,
+        "attack": 45,
+        "defense": 48,
+        "specialAttack": 60,
+        "specialDefense": 65,
+        "speed": 35
+      }
+    },
+    {
+      "dexNumber": 36,
+      "dexNumberFormatted": "#0036",
+      "name": "Clefable",
+      "form": null,
+      "displayName": "Clefable",
+      "slug": "clefable",
+      "detailUrl": "https://pokemondb.net/pokedex/clefable",
+      "types": [
+        "Fairy"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/036.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/clefable.avif",
+      "stats": {
+        "total": 483,
+        "hp": 95,
+        "attack": 70,
+        "defense": 73,
+        "specialAttack": 95,
+        "specialDefense": 90,
+        "speed": 60
+      }
+    },
+    {
+      "dexNumber": 37,
+      "dexNumberFormatted": "#0037",
+      "name": "Vulpix",
+      "form": null,
+      "displayName": "Vulpix",
+      "slug": "vulpix",
+      "detailUrl": "https://pokemondb.net/pokedex/vulpix",
+      "types": [
+        "Fire"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/037.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/vulpix.avif",
+      "stats": {
+        "total": 299,
+        "hp": 38,
+        "attack": 41,
+        "defense": 40,
+        "specialAttack": 50,
+        "specialDefense": 65,
+        "speed": 65
+      }
+    },
+    {
+      "dexNumber": 37,
+      "dexNumberFormatted": "#0037",
+      "name": "Vulpix",
+      "form": "Alolan Vulpix",
+      "displayName": "Vulpix (Alolan Vulpix)",
+      "slug": "vulpix",
+      "detailUrl": "https://pokemondb.net/pokedex/vulpix",
+      "types": [
+        "Ice"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/037-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/vulpix-alolan.avif",
+      "stats": {
+        "total": 299,
+        "hp": 38,
+        "attack": 41,
+        "defense": 40,
+        "specialAttack": 50,
+        "specialDefense": 65,
+        "speed": 65
+      }
+    },
+    {
+      "dexNumber": 38,
+      "dexNumberFormatted": "#0038",
+      "name": "Ninetales",
+      "form": null,
+      "displayName": "Ninetales",
+      "slug": "ninetales",
+      "detailUrl": "https://pokemondb.net/pokedex/ninetales",
+      "types": [
+        "Fire"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/038.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/ninetales.avif",
+      "stats": {
+        "total": 505,
+        "hp": 73,
+        "attack": 76,
+        "defense": 75,
+        "specialAttack": 81,
+        "specialDefense": 100,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 38,
+      "dexNumberFormatted": "#0038",
+      "name": "Ninetales",
+      "form": "Alolan Ninetales",
+      "displayName": "Ninetales (Alolan Ninetales)",
+      "slug": "ninetales",
+      "detailUrl": "https://pokemondb.net/pokedex/ninetales",
+      "types": [
+        "Ice",
+        "Fairy"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/038-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/ninetales-alolan.avif",
+      "stats": {
+        "total": 505,
+        "hp": 73,
+        "attack": 67,
+        "defense": 75,
+        "specialAttack": 81,
+        "specialDefense": 100,
+        "speed": 109
+      }
+    },
+    {
+      "dexNumber": 39,
+      "dexNumberFormatted": "#0039",
+      "name": "Jigglypuff",
+      "form": null,
+      "displayName": "Jigglypuff",
+      "slug": "jigglypuff",
+      "detailUrl": "https://pokemondb.net/pokedex/jigglypuff",
+      "types": [
+        "Normal",
+        "Fairy"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/039.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/jigglypuff.avif",
+      "stats": {
+        "total": 270,
+        "hp": 115,
+        "attack": 45,
+        "defense": 20,
+        "specialAttack": 45,
+        "specialDefense": 25,
+        "speed": 20
+      }
+    },
+    {
+      "dexNumber": 40,
+      "dexNumberFormatted": "#0040",
+      "name": "Wigglytuff",
+      "form": null,
+      "displayName": "Wigglytuff",
+      "slug": "wigglytuff",
+      "detailUrl": "https://pokemondb.net/pokedex/wigglytuff",
+      "types": [
+        "Normal",
+        "Fairy"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/040.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/wigglytuff.avif",
+      "stats": {
+        "total": 435,
+        "hp": 140,
+        "attack": 70,
+        "defense": 45,
+        "specialAttack": 85,
+        "specialDefense": 50,
+        "speed": 45
+      }
+    },
+    {
+      "dexNumber": 41,
+      "dexNumberFormatted": "#0041",
+      "name": "Zubat",
+      "form": null,
+      "displayName": "Zubat",
+      "slug": "zubat",
+      "detailUrl": "https://pokemondb.net/pokedex/zubat",
+      "types": [
+        "Poison",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/041.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/zubat.avif",
+      "stats": {
+        "total": 245,
+        "hp": 40,
+        "attack": 45,
+        "defense": 35,
+        "specialAttack": 30,
+        "specialDefense": 40,
+        "speed": 55
+      }
+    },
+    {
+      "dexNumber": 42,
+      "dexNumberFormatted": "#0042",
+      "name": "Golbat",
+      "form": null,
+      "displayName": "Golbat",
+      "slug": "golbat",
+      "detailUrl": "https://pokemondb.net/pokedex/golbat",
+      "types": [
+        "Poison",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/042.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/golbat.avif",
+      "stats": {
+        "total": 455,
+        "hp": 75,
+        "attack": 80,
+        "defense": 70,
+        "specialAttack": 65,
+        "specialDefense": 75,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 43,
+      "dexNumberFormatted": "#0043",
+      "name": "Oddish",
+      "form": null,
+      "displayName": "Oddish",
+      "slug": "oddish",
+      "detailUrl": "https://pokemondb.net/pokedex/oddish",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/043.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/oddish.avif",
+      "stats": {
+        "total": 320,
+        "hp": 45,
+        "attack": 50,
+        "defense": 55,
+        "specialAttack": 75,
+        "specialDefense": 65,
+        "speed": 30
+      }
+    },
+    {
+      "dexNumber": 44,
+      "dexNumberFormatted": "#0044",
+      "name": "Gloom",
+      "form": null,
+      "displayName": "Gloom",
+      "slug": "gloom",
+      "detailUrl": "https://pokemondb.net/pokedex/gloom",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/044.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/gloom.avif",
+      "stats": {
+        "total": 395,
+        "hp": 60,
+        "attack": 65,
+        "defense": 70,
+        "specialAttack": 85,
+        "specialDefense": 75,
+        "speed": 40
+      }
+    },
+    {
+      "dexNumber": 45,
+      "dexNumberFormatted": "#0045",
+      "name": "Vileplume",
+      "form": null,
+      "displayName": "Vileplume",
+      "slug": "vileplume",
+      "detailUrl": "https://pokemondb.net/pokedex/vileplume",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/045.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/vileplume.avif",
+      "stats": {
+        "total": 490,
+        "hp": 75,
+        "attack": 80,
+        "defense": 85,
+        "specialAttack": 110,
+        "specialDefense": 90,
+        "speed": 50
+      }
+    },
+    {
+      "dexNumber": 46,
+      "dexNumberFormatted": "#0046",
+      "name": "Paras",
+      "form": null,
+      "displayName": "Paras",
+      "slug": "paras",
+      "detailUrl": "https://pokemondb.net/pokedex/paras",
+      "types": [
+        "Bug",
+        "Grass"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/046.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/paras.avif",
+      "stats": {
+        "total": 285,
+        "hp": 35,
+        "attack": 70,
+        "defense": 55,
+        "specialAttack": 45,
+        "specialDefense": 55,
+        "speed": 25
+      }
+    },
+    {
+      "dexNumber": 47,
+      "dexNumberFormatted": "#0047",
+      "name": "Parasect",
+      "form": null,
+      "displayName": "Parasect",
+      "slug": "parasect",
+      "detailUrl": "https://pokemondb.net/pokedex/parasect",
+      "types": [
+        "Bug",
+        "Grass"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/047.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/parasect.avif",
+      "stats": {
+        "total": 405,
+        "hp": 60,
+        "attack": 95,
+        "defense": 80,
+        "specialAttack": 60,
+        "specialDefense": 80,
+        "speed": 30
+      }
+    },
+    {
+      "dexNumber": 48,
+      "dexNumberFormatted": "#0048",
+      "name": "Venonat",
+      "form": null,
+      "displayName": "Venonat",
+      "slug": "venonat",
+      "detailUrl": "https://pokemondb.net/pokedex/venonat",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/048.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/venonat.avif",
+      "stats": {
+        "total": 305,
+        "hp": 60,
+        "attack": 55,
+        "defense": 50,
+        "specialAttack": 40,
+        "specialDefense": 55,
+        "speed": 45
+      }
+    },
+    {
+      "dexNumber": 49,
+      "dexNumberFormatted": "#0049",
+      "name": "Venomoth",
+      "form": null,
+      "displayName": "Venomoth",
+      "slug": "venomoth",
+      "detailUrl": "https://pokemondb.net/pokedex/venomoth",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/049.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/venomoth.avif",
+      "stats": {
+        "total": 450,
+        "hp": 70,
+        "attack": 65,
+        "defense": 60,
+        "specialAttack": 90,
+        "specialDefense": 75,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 50,
+      "dexNumberFormatted": "#0050",
+      "name": "Diglett",
+      "form": null,
+      "displayName": "Diglett",
+      "slug": "diglett",
+      "detailUrl": "https://pokemondb.net/pokedex/diglett",
+      "types": [
+        "Ground"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/050.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/diglett.avif",
+      "stats": {
+        "total": 265,
+        "hp": 10,
+        "attack": 55,
+        "defense": 25,
+        "specialAttack": 35,
+        "specialDefense": 45,
+        "speed": 95
+      }
+    },
+    {
+      "dexNumber": 50,
+      "dexNumberFormatted": "#0050",
+      "name": "Diglett",
+      "form": "Alolan Diglett",
+      "displayName": "Diglett (Alolan Diglett)",
+      "slug": "diglett",
+      "detailUrl": "https://pokemondb.net/pokedex/diglett",
+      "types": [
+        "Ground",
+        "Steel"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/050-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/diglett-alolan.avif",
+      "stats": {
+        "total": 265,
+        "hp": 10,
+        "attack": 55,
+        "defense": 30,
+        "specialAttack": 35,
+        "specialDefense": 45,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 51,
+      "dexNumberFormatted": "#0051",
+      "name": "Dugtrio",
+      "form": null,
+      "displayName": "Dugtrio",
+      "slug": "dugtrio",
+      "detailUrl": "https://pokemondb.net/pokedex/dugtrio",
+      "types": [
+        "Ground"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/051.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/dugtrio.avif",
+      "stats": {
+        "total": 425,
+        "hp": 35,
+        "attack": 100,
+        "defense": 50,
+        "specialAttack": 50,
+        "specialDefense": 70,
+        "speed": 120
+      }
+    },
+    {
+      "dexNumber": 51,
+      "dexNumberFormatted": "#0051",
+      "name": "Dugtrio",
+      "form": "Alolan Dugtrio",
+      "displayName": "Dugtrio (Alolan Dugtrio)",
+      "slug": "dugtrio",
+      "detailUrl": "https://pokemondb.net/pokedex/dugtrio",
+      "types": [
+        "Ground",
+        "Steel"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/051-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/dugtrio-alolan.avif",
+      "stats": {
+        "total": 425,
+        "hp": 35,
+        "attack": 100,
+        "defense": 60,
+        "specialAttack": 50,
+        "specialDefense": 70,
+        "speed": 110
+      }
+    },
+    {
+      "dexNumber": 52,
+      "dexNumberFormatted": "#0052",
+      "name": "Meowth",
+      "form": null,
+      "displayName": "Meowth",
+      "slug": "meowth",
+      "detailUrl": "https://pokemondb.net/pokedex/meowth",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/052.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/meowth.avif",
+      "stats": {
+        "total": 290,
+        "hp": 40,
+        "attack": 45,
+        "defense": 35,
+        "specialAttack": 40,
+        "specialDefense": 40,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 52,
+      "dexNumberFormatted": "#0052",
+      "name": "Meowth",
+      "form": "Alolan Meowth",
+      "displayName": "Meowth (Alolan Meowth)",
+      "slug": "meowth",
+      "detailUrl": "https://pokemondb.net/pokedex/meowth",
+      "types": [
+        "Dark"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/052-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/meowth-alolan.avif",
+      "stats": {
+        "total": 290,
+        "hp": 40,
+        "attack": 35,
+        "defense": 35,
+        "specialAttack": 50,
+        "specialDefense": 40,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 52,
+      "dexNumberFormatted": "#0052",
+      "name": "Meowth",
+      "form": "Galarian Meowth",
+      "displayName": "Meowth (Galarian Meowth)",
+      "slug": "meowth",
+      "detailUrl": "https://pokemondb.net/pokedex/meowth",
+      "types": [
+        "Steel"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/052-Galar.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/meowth-galarian.avif",
+      "stats": {
+        "total": 290,
+        "hp": 50,
+        "attack": 65,
+        "defense": 55,
+        "specialAttack": 40,
+        "specialDefense": 40,
+        "speed": 40
+      }
+    },
+    {
+      "dexNumber": 53,
+      "dexNumberFormatted": "#0053",
+      "name": "Persian",
+      "form": null,
+      "displayName": "Persian",
+      "slug": "persian",
+      "detailUrl": "https://pokemondb.net/pokedex/persian",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/053.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/persian.avif",
+      "stats": {
+        "total": 440,
+        "hp": 65,
+        "attack": 70,
+        "defense": 60,
+        "specialAttack": 65,
+        "specialDefense": 65,
+        "speed": 115
+      }
+    },
+    {
+      "dexNumber": 53,
+      "dexNumberFormatted": "#0053",
+      "name": "Persian",
+      "form": "Alolan Persian",
+      "displayName": "Persian (Alolan Persian)",
+      "slug": "persian",
+      "detailUrl": "https://pokemondb.net/pokedex/persian",
+      "types": [
+        "Dark"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/053-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/persian-alolan.avif",
+      "stats": {
+        "total": 440,
+        "hp": 65,
+        "attack": 60,
+        "defense": 60,
+        "specialAttack": 75,
+        "specialDefense": 65,
+        "speed": 115
+      }
+    },
+    {
+      "dexNumber": 54,
+      "dexNumberFormatted": "#0054",
+      "name": "Psyduck",
+      "form": null,
+      "displayName": "Psyduck",
+      "slug": "psyduck",
+      "detailUrl": "https://pokemondb.net/pokedex/psyduck",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/054.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/psyduck.avif",
+      "stats": {
+        "total": 320,
+        "hp": 50,
+        "attack": 52,
+        "defense": 48,
+        "specialAttack": 65,
+        "specialDefense": 50,
+        "speed": 55
+      }
+    },
+    {
+      "dexNumber": 55,
+      "dexNumberFormatted": "#0055",
+      "name": "Golduck",
+      "form": null,
+      "displayName": "Golduck",
+      "slug": "golduck",
+      "detailUrl": "https://pokemondb.net/pokedex/golduck",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/055.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/golduck.avif",
+      "stats": {
+        "total": 500,
+        "hp": 80,
+        "attack": 82,
+        "defense": 78,
+        "specialAttack": 95,
+        "specialDefense": 80,
+        "speed": 85
+      }
+    },
+    {
+      "dexNumber": 56,
+      "dexNumberFormatted": "#0056",
+      "name": "Mankey",
+      "form": null,
+      "displayName": "Mankey",
+      "slug": "mankey",
+      "detailUrl": "https://pokemondb.net/pokedex/mankey",
+      "types": [
+        "Fighting"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/056.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/mankey.avif",
+      "stats": {
+        "total": 305,
+        "hp": 40,
+        "attack": 80,
+        "defense": 35,
+        "specialAttack": 35,
+        "specialDefense": 45,
+        "speed": 70
+      }
+    },
+    {
+      "dexNumber": 57,
+      "dexNumberFormatted": "#0057",
+      "name": "Primeape",
+      "form": null,
+      "displayName": "Primeape",
+      "slug": "primeape",
+      "detailUrl": "https://pokemondb.net/pokedex/primeape",
+      "types": [
+        "Fighting"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/057.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/primeape.avif",
+      "stats": {
+        "total": 455,
+        "hp": 65,
+        "attack": 105,
+        "defense": 60,
+        "specialAttack": 60,
+        "specialDefense": 70,
+        "speed": 95
+      }
+    },
+    {
+      "dexNumber": 58,
+      "dexNumberFormatted": "#0058",
+      "name": "Growlithe",
+      "form": null,
+      "displayName": "Growlithe",
+      "slug": "growlithe",
+      "detailUrl": "https://pokemondb.net/pokedex/growlithe",
+      "types": [
+        "Fire"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/058.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/growlithe.avif",
+      "stats": {
+        "total": 350,
+        "hp": 55,
+        "attack": 70,
+        "defense": 45,
+        "specialAttack": 70,
+        "specialDefense": 50,
+        "speed": 60
+      }
+    },
+    {
+      "dexNumber": 58,
+      "dexNumberFormatted": "#0058",
+      "name": "Growlithe",
+      "form": "Hisuian Growlithe",
+      "displayName": "Growlithe (Hisuian Growlithe)",
+      "slug": "growlithe",
+      "detailUrl": "https://pokemondb.net/pokedex/growlithe",
+      "types": [
+        "Fire",
+        "Rock"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/058-Hisui.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/growlithe-hisuian.avif",
+      "stats": {
+        "total": 350,
+        "hp": 60,
+        "attack": 75,
+        "defense": 45,
+        "specialAttack": 65,
+        "specialDefense": 50,
+        "speed": 55
+      }
+    },
+    {
+      "dexNumber": 59,
+      "dexNumberFormatted": "#0059",
+      "name": "Arcanine",
+      "form": null,
+      "displayName": "Arcanine",
+      "slug": "arcanine",
+      "detailUrl": "https://pokemondb.net/pokedex/arcanine",
+      "types": [
+        "Fire"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/059.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/arcanine.avif",
+      "stats": {
+        "total": 555,
+        "hp": 90,
+        "attack": 110,
+        "defense": 80,
+        "specialAttack": 100,
+        "specialDefense": 80,
+        "speed": 95
+      }
+    },
+    {
+      "dexNumber": 59,
+      "dexNumberFormatted": "#0059",
+      "name": "Arcanine",
+      "form": "Hisuian Arcanine",
+      "displayName": "Arcanine (Hisuian Arcanine)",
+      "slug": "arcanine",
+      "detailUrl": "https://pokemondb.net/pokedex/arcanine",
+      "types": [
+        "Fire",
+        "Rock"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/059-Hisui.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/arcanine-hisuian.avif",
+      "stats": {
+        "total": 555,
+        "hp": 95,
+        "attack": 115,
+        "defense": 80,
+        "specialAttack": 95,
+        "specialDefense": 80,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 60,
+      "dexNumberFormatted": "#0060",
+      "name": "Poliwag",
+      "form": null,
+      "displayName": "Poliwag",
+      "slug": "poliwag",
+      "detailUrl": "https://pokemondb.net/pokedex/poliwag",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/060.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/poliwag.avif",
+      "stats": {
+        "total": 300,
+        "hp": 40,
+        "attack": 50,
+        "defense": 40,
+        "specialAttack": 40,
+        "specialDefense": 40,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 61,
+      "dexNumberFormatted": "#0061",
+      "name": "Poliwhirl",
+      "form": null,
+      "displayName": "Poliwhirl",
+      "slug": "poliwhirl",
+      "detailUrl": "https://pokemondb.net/pokedex/poliwhirl",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/061.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/poliwhirl.avif",
+      "stats": {
+        "total": 385,
+        "hp": 65,
+        "attack": 65,
+        "defense": 65,
+        "specialAttack": 50,
+        "specialDefense": 50,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 62,
+      "dexNumberFormatted": "#0062",
+      "name": "Poliwrath",
+      "form": null,
+      "displayName": "Poliwrath",
+      "slug": "poliwrath",
+      "detailUrl": "https://pokemondb.net/pokedex/poliwrath",
+      "types": [
+        "Water",
+        "Fighting"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/062.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/poliwrath.avif",
+      "stats": {
+        "total": 510,
+        "hp": 90,
+        "attack": 95,
+        "defense": 95,
+        "specialAttack": 70,
+        "specialDefense": 90,
+        "speed": 70
+      }
+    },
+    {
+      "dexNumber": 63,
+      "dexNumberFormatted": "#0063",
+      "name": "Abra",
+      "form": null,
+      "displayName": "Abra",
+      "slug": "abra",
+      "detailUrl": "https://pokemondb.net/pokedex/abra",
+      "types": [
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/063.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/abra.avif",
+      "stats": {
+        "total": 310,
+        "hp": 25,
+        "attack": 20,
+        "defense": 15,
+        "specialAttack": 105,
+        "specialDefense": 55,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 64,
+      "dexNumberFormatted": "#0064",
+      "name": "Kadabra",
+      "form": null,
+      "displayName": "Kadabra",
+      "slug": "kadabra",
+      "detailUrl": "https://pokemondb.net/pokedex/kadabra",
+      "types": [
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/064.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/kadabra.avif",
+      "stats": {
+        "total": 400,
+        "hp": 40,
+        "attack": 35,
+        "defense": 30,
+        "specialAttack": 120,
+        "specialDefense": 70,
+        "speed": 105
+      }
+    },
+    {
+      "dexNumber": 65,
+      "dexNumberFormatted": "#0065",
+      "name": "Alakazam",
+      "form": null,
+      "displayName": "Alakazam",
+      "slug": "alakazam",
+      "detailUrl": "https://pokemondb.net/pokedex/alakazam",
+      "types": [
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/065.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/alakazam.avif",
+      "stats": {
+        "total": 500,
+        "hp": 55,
+        "attack": 50,
+        "defense": 45,
+        "specialAttack": 135,
+        "specialDefense": 95,
+        "speed": 120
+      }
+    },
+    {
+      "dexNumber": 65,
+      "dexNumberFormatted": "#0065",
+      "name": "Alakazam",
+      "form": "Mega Alakazam",
+      "displayName": "Alakazam (Mega Alakazam)",
+      "slug": "alakazam",
+      "detailUrl": "https://pokemondb.net/pokedex/alakazam",
+      "types": [
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/065-Mega.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/alakazam-mega.avif",
+      "stats": {
+        "total": 600,
+        "hp": 55,
+        "attack": 50,
+        "defense": 65,
+        "specialAttack": 175,
+        "specialDefense": 105,
+        "speed": 150
+      }
+    },
+    {
+      "dexNumber": 66,
+      "dexNumberFormatted": "#0066",
+      "name": "Machop",
+      "form": null,
+      "displayName": "Machop",
+      "slug": "machop",
+      "detailUrl": "https://pokemondb.net/pokedex/machop",
+      "types": [
+        "Fighting"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/066.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/machop.avif",
+      "stats": {
+        "total": 305,
+        "hp": 70,
+        "attack": 80,
+        "defense": 50,
+        "specialAttack": 35,
+        "specialDefense": 35,
+        "speed": 35
+      }
+    },
+    {
+      "dexNumber": 67,
+      "dexNumberFormatted": "#0067",
+      "name": "Machoke",
+      "form": null,
+      "displayName": "Machoke",
+      "slug": "machoke",
+      "detailUrl": "https://pokemondb.net/pokedex/machoke",
+      "types": [
+        "Fighting"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/067.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/machoke.avif",
+      "stats": {
+        "total": 405,
+        "hp": 80,
+        "attack": 100,
+        "defense": 70,
+        "specialAttack": 50,
+        "specialDefense": 60,
+        "speed": 45
+      }
+    },
+    {
+      "dexNumber": 68,
+      "dexNumberFormatted": "#0068",
+      "name": "Machamp",
+      "form": null,
+      "displayName": "Machamp",
+      "slug": "machamp",
+      "detailUrl": "https://pokemondb.net/pokedex/machamp",
+      "types": [
+        "Fighting"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/068.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/machamp.avif",
+      "stats": {
+        "total": 505,
+        "hp": 90,
+        "attack": 130,
+        "defense": 80,
+        "specialAttack": 65,
+        "specialDefense": 85,
+        "speed": 55
+      }
+    },
+    {
+      "dexNumber": 69,
+      "dexNumberFormatted": "#0069",
+      "name": "Bellsprout",
+      "form": null,
+      "displayName": "Bellsprout",
+      "slug": "bellsprout",
+      "detailUrl": "https://pokemondb.net/pokedex/bellsprout",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/069.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/bellsprout.avif",
+      "stats": {
+        "total": 300,
+        "hp": 50,
+        "attack": 75,
+        "defense": 35,
+        "specialAttack": 70,
+        "specialDefense": 30,
+        "speed": 40
+      }
+    },
+    {
+      "dexNumber": 70,
+      "dexNumberFormatted": "#0070",
+      "name": "Weepinbell",
+      "form": null,
+      "displayName": "Weepinbell",
+      "slug": "weepinbell",
+      "detailUrl": "https://pokemondb.net/pokedex/weepinbell",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/070.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/weepinbell.avif",
+      "stats": {
+        "total": 390,
+        "hp": 65,
+        "attack": 90,
+        "defense": 50,
+        "specialAttack": 85,
+        "specialDefense": 45,
+        "speed": 55
+      }
+    },
+    {
+      "dexNumber": 71,
+      "dexNumberFormatted": "#0071",
+      "name": "Victreebel",
+      "form": null,
+      "displayName": "Victreebel",
+      "slug": "victreebel",
+      "detailUrl": "https://pokemondb.net/pokedex/victreebel",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/071.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/victreebel.avif",
+      "stats": {
+        "total": 490,
+        "hp": 80,
+        "attack": 105,
+        "defense": 65,
+        "specialAttack": 100,
+        "specialDefense": 70,
+        "speed": 70
+      }
+    },
+    {
+      "dexNumber": 71,
+      "dexNumberFormatted": "#0071",
+      "name": "Victreebel",
+      "form": "Mega Victreebel",
+      "displayName": "Victreebel (Mega Victreebel)",
+      "slug": "victreebel",
+      "detailUrl": "https://pokemondb.net/pokedex/victreebel",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/071.png",
+      "imageAvifUrl": null,
+      "stats": {
+        "total": 590,
+        "hp": 80,
+        "attack": 125,
+        "defense": 85,
+        "specialAttack": 135,
+        "specialDefense": 95,
+        "speed": 70
+      }
+    },
+    {
+      "dexNumber": 72,
+      "dexNumberFormatted": "#0072",
+      "name": "Tentacool",
+      "form": null,
+      "displayName": "Tentacool",
+      "slug": "tentacool",
+      "detailUrl": "https://pokemondb.net/pokedex/tentacool",
+      "types": [
+        "Water",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/072.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/tentacool.avif",
+      "stats": {
+        "total": 335,
+        "hp": 40,
+        "attack": 40,
+        "defense": 35,
+        "specialAttack": 50,
+        "specialDefense": 100,
+        "speed": 70
+      }
+    },
+    {
+      "dexNumber": 73,
+      "dexNumberFormatted": "#0073",
+      "name": "Tentacruel",
+      "form": null,
+      "displayName": "Tentacruel",
+      "slug": "tentacruel",
+      "detailUrl": "https://pokemondb.net/pokedex/tentacruel",
+      "types": [
+        "Water",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/073.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/tentacruel.avif",
+      "stats": {
+        "total": 515,
+        "hp": 80,
+        "attack": 70,
+        "defense": 65,
+        "specialAttack": 80,
+        "specialDefense": 120,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 74,
+      "dexNumberFormatted": "#0074",
+      "name": "Geodude",
+      "form": null,
+      "displayName": "Geodude",
+      "slug": "geodude",
+      "detailUrl": "https://pokemondb.net/pokedex/geodude",
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/074.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/geodude.avif",
+      "stats": {
+        "total": 300,
+        "hp": 40,
+        "attack": 80,
+        "defense": 100,
+        "specialAttack": 30,
+        "specialDefense": 30,
+        "speed": 20
+      }
+    },
+    {
+      "dexNumber": 74,
+      "dexNumberFormatted": "#0074",
+      "name": "Geodude",
+      "form": "Alolan Geodude",
+      "displayName": "Geodude (Alolan Geodude)",
+      "slug": "geodude",
+      "detailUrl": "https://pokemondb.net/pokedex/geodude",
+      "types": [
+        "Rock",
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/074-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/geodude-alolan.avif",
+      "stats": {
+        "total": 300,
+        "hp": 40,
+        "attack": 80,
+        "defense": 100,
+        "specialAttack": 30,
+        "specialDefense": 30,
+        "speed": 20
+      }
+    },
+    {
+      "dexNumber": 75,
+      "dexNumberFormatted": "#0075",
+      "name": "Graveler",
+      "form": null,
+      "displayName": "Graveler",
+      "slug": "graveler",
+      "detailUrl": "https://pokemondb.net/pokedex/graveler",
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/075.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/graveler.avif",
+      "stats": {
+        "total": 390,
+        "hp": 55,
+        "attack": 95,
+        "defense": 115,
+        "specialAttack": 45,
+        "specialDefense": 45,
+        "speed": 35
+      }
+    },
+    {
+      "dexNumber": 75,
+      "dexNumberFormatted": "#0075",
+      "name": "Graveler",
+      "form": "Alolan Graveler",
+      "displayName": "Graveler (Alolan Graveler)",
+      "slug": "graveler",
+      "detailUrl": "https://pokemondb.net/pokedex/graveler",
+      "types": [
+        "Rock",
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/075-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/graveler-alolan.avif",
+      "stats": {
+        "total": 390,
+        "hp": 55,
+        "attack": 95,
+        "defense": 115,
+        "specialAttack": 45,
+        "specialDefense": 45,
+        "speed": 35
+      }
+    },
+    {
+      "dexNumber": 76,
+      "dexNumberFormatted": "#0076",
+      "name": "Golem",
+      "form": null,
+      "displayName": "Golem",
+      "slug": "golem",
+      "detailUrl": "https://pokemondb.net/pokedex/golem",
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/076.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/golem.avif",
+      "stats": {
+        "total": 495,
+        "hp": 80,
+        "attack": 120,
+        "defense": 130,
+        "specialAttack": 55,
+        "specialDefense": 65,
+        "speed": 45
+      }
+    },
+    {
+      "dexNumber": 76,
+      "dexNumberFormatted": "#0076",
+      "name": "Golem",
+      "form": "Alolan Golem",
+      "displayName": "Golem (Alolan Golem)",
+      "slug": "golem",
+      "detailUrl": "https://pokemondb.net/pokedex/golem",
+      "types": [
+        "Rock",
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/076-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/golem-alolan.avif",
+      "stats": {
+        "total": 495,
+        "hp": 80,
+        "attack": 120,
+        "defense": 130,
+        "specialAttack": 55,
+        "specialDefense": 65,
+        "speed": 45
+      }
+    },
+    {
+      "dexNumber": 77,
+      "dexNumberFormatted": "#0077",
+      "name": "Ponyta",
+      "form": null,
+      "displayName": "Ponyta",
+      "slug": "ponyta",
+      "detailUrl": "https://pokemondb.net/pokedex/ponyta",
+      "types": [
+        "Fire"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/077.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/ponyta.avif",
+      "stats": {
+        "total": 410,
+        "hp": 50,
+        "attack": 85,
+        "defense": 55,
+        "specialAttack": 65,
+        "specialDefense": 65,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 77,
+      "dexNumberFormatted": "#0077",
+      "name": "Ponyta",
+      "form": "Galarian Ponyta",
+      "displayName": "Ponyta (Galarian Ponyta)",
+      "slug": "ponyta",
+      "detailUrl": "https://pokemondb.net/pokedex/ponyta",
+      "types": [
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/077-Galar.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/ponyta-galarian.avif",
+      "stats": {
+        "total": 410,
+        "hp": 50,
+        "attack": 85,
+        "defense": 55,
+        "specialAttack": 65,
+        "specialDefense": 65,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 78,
+      "dexNumberFormatted": "#0078",
+      "name": "Rapidash",
+      "form": null,
+      "displayName": "Rapidash",
+      "slug": "rapidash",
+      "detailUrl": "https://pokemondb.net/pokedex/rapidash",
+      "types": [
+        "Fire"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/078.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/rapidash.avif",
+      "stats": {
+        "total": 500,
+        "hp": 65,
+        "attack": 100,
+        "defense": 70,
+        "specialAttack": 80,
+        "specialDefense": 80,
+        "speed": 105
+      }
+    },
+    {
+      "dexNumber": 78,
+      "dexNumberFormatted": "#0078",
+      "name": "Rapidash",
+      "form": "Galarian Rapidash",
+      "displayName": "Rapidash (Galarian Rapidash)",
+      "slug": "rapidash",
+      "detailUrl": "https://pokemondb.net/pokedex/rapidash",
+      "types": [
+        "Psychic",
+        "Fairy"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/078-Galar.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/rapidash-galarian.avif",
+      "stats": {
+        "total": 500,
+        "hp": 65,
+        "attack": 100,
+        "defense": 70,
+        "specialAttack": 80,
+        "specialDefense": 80,
+        "speed": 105
+      }
+    },
+    {
+      "dexNumber": 79,
+      "dexNumberFormatted": "#0079",
+      "name": "Slowpoke",
+      "form": null,
+      "displayName": "Slowpoke",
+      "slug": "slowpoke",
+      "detailUrl": "https://pokemondb.net/pokedex/slowpoke",
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/079.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/slowpoke.avif",
+      "stats": {
+        "total": 315,
+        "hp": 90,
+        "attack": 65,
+        "defense": 65,
+        "specialAttack": 40,
+        "specialDefense": 40,
+        "speed": 15
+      }
+    },
+    {
+      "dexNumber": 79,
+      "dexNumberFormatted": "#0079",
+      "name": "Slowpoke",
+      "form": "Galarian Slowpoke",
+      "displayName": "Slowpoke (Galarian Slowpoke)",
+      "slug": "slowpoke",
+      "detailUrl": "https://pokemondb.net/pokedex/slowpoke",
+      "types": [
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/079-Galar.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/slowpoke-galarian.avif",
+      "stats": {
+        "total": 315,
+        "hp": 90,
+        "attack": 65,
+        "defense": 65,
+        "specialAttack": 40,
+        "specialDefense": 40,
+        "speed": 15
+      }
+    },
+    {
+      "dexNumber": 80,
+      "dexNumberFormatted": "#0080",
+      "name": "Slowbro",
+      "form": null,
+      "displayName": "Slowbro",
+      "slug": "slowbro",
+      "detailUrl": "https://pokemondb.net/pokedex/slowbro",
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/080.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/slowbro.avif",
+      "stats": {
+        "total": 490,
+        "hp": 95,
+        "attack": 75,
+        "defense": 110,
+        "specialAttack": 100,
+        "specialDefense": 80,
+        "speed": 30
+      }
+    },
+    {
+      "dexNumber": 80,
+      "dexNumberFormatted": "#0080",
+      "name": "Slowbro",
+      "form": "Mega Slowbro",
+      "displayName": "Slowbro (Mega Slowbro)",
+      "slug": "slowbro",
+      "detailUrl": "https://pokemondb.net/pokedex/slowbro",
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/080-Mega.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/slowbro-mega.avif",
+      "stats": {
+        "total": 590,
+        "hp": 95,
+        "attack": 75,
+        "defense": 180,
+        "specialAttack": 130,
+        "specialDefense": 80,
+        "speed": 30
+      }
+    },
+    {
+      "dexNumber": 80,
+      "dexNumberFormatted": "#0080",
+      "name": "Slowbro",
+      "form": "Galarian Slowbro",
+      "displayName": "Slowbro (Galarian Slowbro)",
+      "slug": "slowbro",
+      "detailUrl": "https://pokemondb.net/pokedex/slowbro",
+      "types": [
+        "Poison",
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/080-Galar.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/slowbro-galarian.avif",
+      "stats": {
+        "total": 490,
+        "hp": 95,
+        "attack": 100,
+        "defense": 95,
+        "specialAttack": 100,
+        "specialDefense": 70,
+        "speed": 30
+      }
+    },
+    {
+      "dexNumber": 81,
+      "dexNumberFormatted": "#0081",
+      "name": "Magnemite",
+      "form": null,
+      "displayName": "Magnemite",
+      "slug": "magnemite",
+      "detailUrl": "https://pokemondb.net/pokedex/magnemite",
+      "types": [
+        "Electric",
+        "Steel"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/081.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/magnemite.avif",
+      "stats": {
+        "total": 325,
+        "hp": 25,
+        "attack": 35,
+        "defense": 70,
+        "specialAttack": 95,
+        "specialDefense": 55,
+        "speed": 45
+      }
+    },
+    {
+      "dexNumber": 82,
+      "dexNumberFormatted": "#0082",
+      "name": "Magneton",
+      "form": null,
+      "displayName": "Magneton",
+      "slug": "magneton",
+      "detailUrl": "https://pokemondb.net/pokedex/magneton",
+      "types": [
+        "Electric",
+        "Steel"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/082.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/magneton.avif",
+      "stats": {
+        "total": 465,
+        "hp": 50,
+        "attack": 60,
+        "defense": 95,
+        "specialAttack": 120,
+        "specialDefense": 70,
+        "speed": 70
+      }
+    },
+    {
+      "dexNumber": 83,
+      "dexNumberFormatted": "#0083",
+      "name": "Farfetch'd",
+      "form": null,
+      "displayName": "Farfetch'd",
+      "slug": "farfetchd",
+      "detailUrl": "https://pokemondb.net/pokedex/farfetchd",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/083.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/farfetchd.avif",
+      "stats": {
+        "total": 377,
+        "hp": 52,
+        "attack": 90,
+        "defense": 55,
+        "specialAttack": 58,
+        "specialDefense": 62,
+        "speed": 60
+      }
+    },
+    {
+      "dexNumber": 83,
+      "dexNumberFormatted": "#0083",
+      "name": "Farfetch'd",
+      "form": "Galarian Farfetch'd",
+      "displayName": "Farfetch'd (Galarian Farfetch'd)",
+      "slug": "farfetchd",
+      "detailUrl": "https://pokemondb.net/pokedex/farfetchd",
+      "types": [
+        "Fighting"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/083-Galar.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/farfetchd-galarian.avif",
+      "stats": {
+        "total": 377,
+        "hp": 52,
+        "attack": 95,
+        "defense": 55,
+        "specialAttack": 58,
+        "specialDefense": 62,
+        "speed": 55
+      }
+    },
+    {
+      "dexNumber": 84,
+      "dexNumberFormatted": "#0084",
+      "name": "Doduo",
+      "form": null,
+      "displayName": "Doduo",
+      "slug": "doduo",
+      "detailUrl": "https://pokemondb.net/pokedex/doduo",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/084.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/doduo.avif",
+      "stats": {
+        "total": 310,
+        "hp": 35,
+        "attack": 85,
+        "defense": 45,
+        "specialAttack": 35,
+        "specialDefense": 35,
+        "speed": 75
+      }
+    },
+    {
+      "dexNumber": 85,
+      "dexNumberFormatted": "#0085",
+      "name": "Dodrio",
+      "form": null,
+      "displayName": "Dodrio",
+      "slug": "dodrio",
+      "detailUrl": "https://pokemondb.net/pokedex/dodrio",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/085.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/dodrio.avif",
+      "stats": {
+        "total": 470,
+        "hp": 60,
+        "attack": 110,
+        "defense": 70,
+        "specialAttack": 60,
+        "specialDefense": 60,
+        "speed": 110
+      }
+    },
+    {
+      "dexNumber": 86,
+      "dexNumberFormatted": "#0086",
+      "name": "Seel",
+      "form": null,
+      "displayName": "Seel",
+      "slug": "seel",
+      "detailUrl": "https://pokemondb.net/pokedex/seel",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/086.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/seel.avif",
+      "stats": {
+        "total": 325,
+        "hp": 65,
+        "attack": 45,
+        "defense": 55,
+        "specialAttack": 45,
+        "specialDefense": 70,
+        "speed": 45
+      }
+    },
+    {
+      "dexNumber": 87,
+      "dexNumberFormatted": "#0087",
+      "name": "Dewgong",
+      "form": null,
+      "displayName": "Dewgong",
+      "slug": "dewgong",
+      "detailUrl": "https://pokemondb.net/pokedex/dewgong",
+      "types": [
+        "Water",
+        "Ice"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/087.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/dewgong.avif",
+      "stats": {
+        "total": 475,
+        "hp": 90,
+        "attack": 70,
+        "defense": 80,
+        "specialAttack": 70,
+        "specialDefense": 95,
+        "speed": 70
+      }
+    },
+    {
+      "dexNumber": 88,
+      "dexNumberFormatted": "#0088",
+      "name": "Grimer",
+      "form": null,
+      "displayName": "Grimer",
+      "slug": "grimer",
+      "detailUrl": "https://pokemondb.net/pokedex/grimer",
+      "types": [
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/088.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/grimer.avif",
+      "stats": {
+        "total": 325,
+        "hp": 80,
+        "attack": 80,
+        "defense": 50,
+        "specialAttack": 40,
+        "specialDefense": 50,
+        "speed": 25
+      }
+    },
+    {
+      "dexNumber": 88,
+      "dexNumberFormatted": "#0088",
+      "name": "Grimer",
+      "form": "Alolan Grimer",
+      "displayName": "Grimer (Alolan Grimer)",
+      "slug": "grimer",
+      "detailUrl": "https://pokemondb.net/pokedex/grimer",
+      "types": [
+        "Poison",
+        "Dark"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/088-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/grimer-alolan.avif",
+      "stats": {
+        "total": 325,
+        "hp": 80,
+        "attack": 80,
+        "defense": 50,
+        "specialAttack": 40,
+        "specialDefense": 50,
+        "speed": 25
+      }
+    },
+    {
+      "dexNumber": 89,
+      "dexNumberFormatted": "#0089",
+      "name": "Muk",
+      "form": null,
+      "displayName": "Muk",
+      "slug": "muk",
+      "detailUrl": "https://pokemondb.net/pokedex/muk",
+      "types": [
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/089.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/muk.avif",
+      "stats": {
+        "total": 500,
+        "hp": 105,
+        "attack": 105,
+        "defense": 75,
+        "specialAttack": 65,
+        "specialDefense": 100,
+        "speed": 50
+      }
+    },
+    {
+      "dexNumber": 89,
+      "dexNumberFormatted": "#0089",
+      "name": "Muk",
+      "form": "Alolan Muk",
+      "displayName": "Muk (Alolan Muk)",
+      "slug": "muk",
+      "detailUrl": "https://pokemondb.net/pokedex/muk",
+      "types": [
+        "Poison",
+        "Dark"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/089-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/muk-alolan.avif",
+      "stats": {
+        "total": 500,
+        "hp": 105,
+        "attack": 105,
+        "defense": 75,
+        "specialAttack": 65,
+        "specialDefense": 100,
+        "speed": 50
+      }
+    },
+    {
+      "dexNumber": 90,
+      "dexNumberFormatted": "#0090",
+      "name": "Shellder",
+      "form": null,
+      "displayName": "Shellder",
+      "slug": "shellder",
+      "detailUrl": "https://pokemondb.net/pokedex/shellder",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/090.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/shellder.avif",
+      "stats": {
+        "total": 305,
+        "hp": 30,
+        "attack": 65,
+        "defense": 100,
+        "specialAttack": 45,
+        "specialDefense": 25,
+        "speed": 40
+      }
+    },
+    {
+      "dexNumber": 91,
+      "dexNumberFormatted": "#0091",
+      "name": "Cloyster",
+      "form": null,
+      "displayName": "Cloyster",
+      "slug": "cloyster",
+      "detailUrl": "https://pokemondb.net/pokedex/cloyster",
+      "types": [
+        "Water",
+        "Ice"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/091.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/cloyster.avif",
+      "stats": {
+        "total": 525,
+        "hp": 50,
+        "attack": 95,
+        "defense": 180,
+        "specialAttack": 85,
+        "specialDefense": 45,
+        "speed": 70
+      }
+    },
+    {
+      "dexNumber": 92,
+      "dexNumberFormatted": "#0092",
+      "name": "Gastly",
+      "form": null,
+      "displayName": "Gastly",
+      "slug": "gastly",
+      "detailUrl": "https://pokemondb.net/pokedex/gastly",
+      "types": [
+        "Ghost",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/092.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/gastly.avif",
+      "stats": {
+        "total": 310,
+        "hp": 30,
+        "attack": 35,
+        "defense": 30,
+        "specialAttack": 100,
+        "specialDefense": 35,
+        "speed": 80
+      }
+    },
+    {
+      "dexNumber": 93,
+      "dexNumberFormatted": "#0093",
+      "name": "Haunter",
+      "form": null,
+      "displayName": "Haunter",
+      "slug": "haunter",
+      "detailUrl": "https://pokemondb.net/pokedex/haunter",
+      "types": [
+        "Ghost",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/093.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/haunter.avif",
+      "stats": {
+        "total": 405,
+        "hp": 45,
+        "attack": 50,
+        "defense": 45,
+        "specialAttack": 115,
+        "specialDefense": 55,
+        "speed": 95
+      }
+    },
+    {
+      "dexNumber": 94,
+      "dexNumberFormatted": "#0094",
+      "name": "Gengar",
+      "form": null,
+      "displayName": "Gengar",
+      "slug": "gengar",
+      "detailUrl": "https://pokemondb.net/pokedex/gengar",
+      "types": [
+        "Ghost",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/094.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/gengar.avif",
+      "stats": {
+        "total": 500,
+        "hp": 60,
+        "attack": 65,
+        "defense": 60,
+        "specialAttack": 130,
+        "specialDefense": 75,
+        "speed": 110
+      }
+    },
+    {
+      "dexNumber": 94,
+      "dexNumberFormatted": "#0094",
+      "name": "Gengar",
+      "form": "Mega Gengar",
+      "displayName": "Gengar (Mega Gengar)",
+      "slug": "gengar",
+      "detailUrl": "https://pokemondb.net/pokedex/gengar",
+      "types": [
+        "Ghost",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/094-Mega.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/gengar-mega.avif",
+      "stats": {
+        "total": 600,
+        "hp": 60,
+        "attack": 65,
+        "defense": 80,
+        "specialAttack": 170,
+        "specialDefense": 95,
+        "speed": 130
+      }
+    },
+    {
+      "dexNumber": 95,
+      "dexNumberFormatted": "#0095",
+      "name": "Onix",
+      "form": null,
+      "displayName": "Onix",
+      "slug": "onix",
+      "detailUrl": "https://pokemondb.net/pokedex/onix",
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/095.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/onix.avif",
+      "stats": {
+        "total": 385,
+        "hp": 35,
+        "attack": 45,
+        "defense": 160,
+        "specialAttack": 30,
+        "specialDefense": 45,
+        "speed": 70
+      }
+    },
+    {
+      "dexNumber": 96,
+      "dexNumberFormatted": "#0096",
+      "name": "Drowzee",
+      "form": null,
+      "displayName": "Drowzee",
+      "slug": "drowzee",
+      "detailUrl": "https://pokemondb.net/pokedex/drowzee",
+      "types": [
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/096.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/drowzee.avif",
+      "stats": {
+        "total": 328,
+        "hp": 60,
+        "attack": 48,
+        "defense": 45,
+        "specialAttack": 43,
+        "specialDefense": 90,
+        "speed": 42
+      }
+    },
+    {
+      "dexNumber": 97,
+      "dexNumberFormatted": "#0097",
+      "name": "Hypno",
+      "form": null,
+      "displayName": "Hypno",
+      "slug": "hypno",
+      "detailUrl": "https://pokemondb.net/pokedex/hypno",
+      "types": [
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/097.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/hypno.avif",
+      "stats": {
+        "total": 483,
+        "hp": 85,
+        "attack": 73,
+        "defense": 70,
+        "specialAttack": 73,
+        "specialDefense": 115,
+        "speed": 67
+      }
+    },
+    {
+      "dexNumber": 98,
+      "dexNumberFormatted": "#0098",
+      "name": "Krabby",
+      "form": null,
+      "displayName": "Krabby",
+      "slug": "krabby",
+      "detailUrl": "https://pokemondb.net/pokedex/krabby",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/098.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/krabby.avif",
+      "stats": {
+        "total": 325,
+        "hp": 30,
+        "attack": 105,
+        "defense": 90,
+        "specialAttack": 25,
+        "specialDefense": 25,
+        "speed": 50
+      }
+    },
+    {
+      "dexNumber": 99,
+      "dexNumberFormatted": "#0099",
+      "name": "Kingler",
+      "form": null,
+      "displayName": "Kingler",
+      "slug": "kingler",
+      "detailUrl": "https://pokemondb.net/pokedex/kingler",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/099.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/kingler.avif",
+      "stats": {
+        "total": 475,
+        "hp": 55,
+        "attack": 130,
+        "defense": 115,
+        "specialAttack": 50,
+        "specialDefense": 50,
+        "speed": 75
+      }
+    },
+    {
+      "dexNumber": 100,
+      "dexNumberFormatted": "#0100",
+      "name": "Voltorb",
+      "form": null,
+      "displayName": "Voltorb",
+      "slug": "voltorb",
+      "detailUrl": "https://pokemondb.net/pokedex/voltorb",
+      "types": [
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/100.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/voltorb.avif",
+      "stats": {
+        "total": 330,
+        "hp": 40,
+        "attack": 30,
+        "defense": 50,
+        "specialAttack": 55,
+        "specialDefense": 55,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 100,
+      "dexNumberFormatted": "#0100",
+      "name": "Voltorb",
+      "form": "Hisuian Voltorb",
+      "displayName": "Voltorb (Hisuian Voltorb)",
+      "slug": "voltorb",
+      "detailUrl": "https://pokemondb.net/pokedex/voltorb",
+      "types": [
+        "Electric",
+        "Grass"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/100-Hisui.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/voltorb-hisuian.avif",
+      "stats": {
+        "total": 330,
+        "hp": 40,
+        "attack": 30,
+        "defense": 50,
+        "specialAttack": 55,
+        "specialDefense": 55,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 101,
+      "dexNumberFormatted": "#0101",
+      "name": "Electrode",
+      "form": null,
+      "displayName": "Electrode",
+      "slug": "electrode",
+      "detailUrl": "https://pokemondb.net/pokedex/electrode",
+      "types": [
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/101.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/electrode.avif",
+      "stats": {
+        "total": 490,
+        "hp": 60,
+        "attack": 50,
+        "defense": 70,
+        "specialAttack": 80,
+        "specialDefense": 80,
+        "speed": 150
+      }
+    },
+    {
+      "dexNumber": 101,
+      "dexNumberFormatted": "#0101",
+      "name": "Electrode",
+      "form": "Hisuian Electrode",
+      "displayName": "Electrode (Hisuian Electrode)",
+      "slug": "electrode",
+      "detailUrl": "https://pokemondb.net/pokedex/electrode",
+      "types": [
+        "Electric",
+        "Grass"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/101-Hisui.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/electrode-hisuian.avif",
+      "stats": {
+        "total": 490,
+        "hp": 60,
+        "attack": 50,
+        "defense": 70,
+        "specialAttack": 80,
+        "specialDefense": 80,
+        "speed": 150
+      }
+    },
+    {
+      "dexNumber": 102,
+      "dexNumberFormatted": "#0102",
+      "name": "Exeggcute",
+      "form": null,
+      "displayName": "Exeggcute",
+      "slug": "exeggcute",
+      "detailUrl": "https://pokemondb.net/pokedex/exeggcute",
+      "types": [
+        "Grass",
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/102.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/exeggcute.avif",
+      "stats": {
+        "total": 325,
+        "hp": 60,
+        "attack": 40,
+        "defense": 80,
+        "specialAttack": 60,
+        "specialDefense": 45,
+        "speed": 40
+      }
+    },
+    {
+      "dexNumber": 103,
+      "dexNumberFormatted": "#0103",
+      "name": "Exeggutor",
+      "form": null,
+      "displayName": "Exeggutor",
+      "slug": "exeggutor",
+      "detailUrl": "https://pokemondb.net/pokedex/exeggutor",
+      "types": [
+        "Grass",
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/103.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/exeggutor.avif",
+      "stats": {
+        "total": 530,
+        "hp": 95,
+        "attack": 95,
+        "defense": 85,
+        "specialAttack": 125,
+        "specialDefense": 75,
+        "speed": 55
+      }
+    },
+    {
+      "dexNumber": 103,
+      "dexNumberFormatted": "#0103",
+      "name": "Exeggutor",
+      "form": "Alolan Exeggutor",
+      "displayName": "Exeggutor (Alolan Exeggutor)",
+      "slug": "exeggutor",
+      "detailUrl": "https://pokemondb.net/pokedex/exeggutor",
+      "types": [
+        "Grass",
+        "Dragon"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/103-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/exeggutor-alolan.avif",
+      "stats": {
+        "total": 530,
+        "hp": 95,
+        "attack": 105,
+        "defense": 85,
+        "specialAttack": 125,
+        "specialDefense": 75,
+        "speed": 45
+      }
+    },
+    {
+      "dexNumber": 104,
+      "dexNumberFormatted": "#0104",
+      "name": "Cubone",
+      "form": null,
+      "displayName": "Cubone",
+      "slug": "cubone",
+      "detailUrl": "https://pokemondb.net/pokedex/cubone",
+      "types": [
+        "Ground"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/104.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/cubone.avif",
+      "stats": {
+        "total": 320,
+        "hp": 50,
+        "attack": 50,
+        "defense": 95,
+        "specialAttack": 40,
+        "specialDefense": 50,
+        "speed": 35
+      }
+    },
+    {
+      "dexNumber": 105,
+      "dexNumberFormatted": "#0105",
+      "name": "Marowak",
+      "form": null,
+      "displayName": "Marowak",
+      "slug": "marowak",
+      "detailUrl": "https://pokemondb.net/pokedex/marowak",
+      "types": [
+        "Ground"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/105.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/marowak.avif",
+      "stats": {
+        "total": 425,
+        "hp": 60,
+        "attack": 80,
+        "defense": 110,
+        "specialAttack": 50,
+        "specialDefense": 80,
+        "speed": 45
+      }
+    },
+    {
+      "dexNumber": 105,
+      "dexNumberFormatted": "#0105",
+      "name": "Marowak",
+      "form": "Alolan Marowak",
+      "displayName": "Marowak (Alolan Marowak)",
+      "slug": "marowak",
+      "detailUrl": "https://pokemondb.net/pokedex/marowak",
+      "types": [
+        "Fire",
+        "Ghost"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/105-Alola.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/marowak-alolan.avif",
+      "stats": {
+        "total": 425,
+        "hp": 60,
+        "attack": 80,
+        "defense": 110,
+        "specialAttack": 50,
+        "specialDefense": 80,
+        "speed": 45
+      }
+    },
+    {
+      "dexNumber": 106,
+      "dexNumberFormatted": "#0106",
+      "name": "Hitmonlee",
+      "form": null,
+      "displayName": "Hitmonlee",
+      "slug": "hitmonlee",
+      "detailUrl": "https://pokemondb.net/pokedex/hitmonlee",
+      "types": [
+        "Fighting"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/106.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/hitmonlee.avif",
+      "stats": {
+        "total": 455,
+        "hp": 50,
+        "attack": 120,
+        "defense": 53,
+        "specialAttack": 35,
+        "specialDefense": 110,
+        "speed": 87
+      }
+    },
+    {
+      "dexNumber": 107,
+      "dexNumberFormatted": "#0107",
+      "name": "Hitmonchan",
+      "form": null,
+      "displayName": "Hitmonchan",
+      "slug": "hitmonchan",
+      "detailUrl": "https://pokemondb.net/pokedex/hitmonchan",
+      "types": [
+        "Fighting"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/107.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/hitmonchan.avif",
+      "stats": {
+        "total": 455,
+        "hp": 50,
+        "attack": 105,
+        "defense": 79,
+        "specialAttack": 35,
+        "specialDefense": 110,
+        "speed": 76
+      }
+    },
+    {
+      "dexNumber": 108,
+      "dexNumberFormatted": "#0108",
+      "name": "Lickitung",
+      "form": null,
+      "displayName": "Lickitung",
+      "slug": "lickitung",
+      "detailUrl": "https://pokemondb.net/pokedex/lickitung",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/108.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/lickitung.avif",
+      "stats": {
+        "total": 385,
+        "hp": 90,
+        "attack": 55,
+        "defense": 75,
+        "specialAttack": 60,
+        "specialDefense": 75,
+        "speed": 30
+      }
+    },
+    {
+      "dexNumber": 109,
+      "dexNumberFormatted": "#0109",
+      "name": "Koffing",
+      "form": null,
+      "displayName": "Koffing",
+      "slug": "koffing",
+      "detailUrl": "https://pokemondb.net/pokedex/koffing",
+      "types": [
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/109.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/koffing.avif",
+      "stats": {
+        "total": 340,
+        "hp": 40,
+        "attack": 65,
+        "defense": 95,
+        "specialAttack": 60,
+        "specialDefense": 45,
+        "speed": 35
+      }
+    },
+    {
+      "dexNumber": 110,
+      "dexNumberFormatted": "#0110",
+      "name": "Weezing",
+      "form": null,
+      "displayName": "Weezing",
+      "slug": "weezing",
+      "detailUrl": "https://pokemondb.net/pokedex/weezing",
+      "types": [
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/110.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/weezing.avif",
+      "stats": {
+        "total": 490,
+        "hp": 65,
+        "attack": 90,
+        "defense": 120,
+        "specialAttack": 85,
+        "specialDefense": 70,
+        "speed": 60
+      }
+    },
+    {
+      "dexNumber": 110,
+      "dexNumberFormatted": "#0110",
+      "name": "Weezing",
+      "form": "Galarian Weezing",
+      "displayName": "Weezing (Galarian Weezing)",
+      "slug": "weezing",
+      "detailUrl": "https://pokemondb.net/pokedex/weezing",
+      "types": [
+        "Poison",
+        "Fairy"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/110-Galar.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/weezing-galarian.avif",
+      "stats": {
+        "total": 490,
+        "hp": 65,
+        "attack": 90,
+        "defense": 120,
+        "specialAttack": 85,
+        "specialDefense": 70,
+        "speed": 60
+      }
+    },
+    {
+      "dexNumber": 111,
+      "dexNumberFormatted": "#0111",
+      "name": "Rhyhorn",
+      "form": null,
+      "displayName": "Rhyhorn",
+      "slug": "rhyhorn",
+      "detailUrl": "https://pokemondb.net/pokedex/rhyhorn",
+      "types": [
+        "Ground",
+        "Rock"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/111.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/rhyhorn.avif",
+      "stats": {
+        "total": 345,
+        "hp": 80,
+        "attack": 85,
+        "defense": 95,
+        "specialAttack": 30,
+        "specialDefense": 30,
+        "speed": 25
+      }
+    },
+    {
+      "dexNumber": 112,
+      "dexNumberFormatted": "#0112",
+      "name": "Rhydon",
+      "form": null,
+      "displayName": "Rhydon",
+      "slug": "rhydon",
+      "detailUrl": "https://pokemondb.net/pokedex/rhydon",
+      "types": [
+        "Ground",
+        "Rock"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/112.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/rhydon.avif",
+      "stats": {
+        "total": 485,
+        "hp": 105,
+        "attack": 130,
+        "defense": 120,
+        "specialAttack": 45,
+        "specialDefense": 45,
+        "speed": 40
+      }
+    },
+    {
+      "dexNumber": 113,
+      "dexNumberFormatted": "#0113",
+      "name": "Chansey",
+      "form": null,
+      "displayName": "Chansey",
+      "slug": "chansey",
+      "detailUrl": "https://pokemondb.net/pokedex/chansey",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/113.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/chansey.avif",
+      "stats": {
+        "total": 450,
+        "hp": 250,
+        "attack": 5,
+        "defense": 5,
+        "specialAttack": 35,
+        "specialDefense": 105,
+        "speed": 50
+      }
+    },
+    {
+      "dexNumber": 114,
+      "dexNumberFormatted": "#0114",
+      "name": "Tangela",
+      "form": null,
+      "displayName": "Tangela",
+      "slug": "tangela",
+      "detailUrl": "https://pokemondb.net/pokedex/tangela",
+      "types": [
+        "Grass"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/114.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/tangela.avif",
+      "stats": {
+        "total": 435,
+        "hp": 65,
+        "attack": 55,
+        "defense": 115,
+        "specialAttack": 100,
+        "specialDefense": 40,
+        "speed": 60
+      }
+    },
+    {
+      "dexNumber": 115,
+      "dexNumberFormatted": "#0115",
+      "name": "Kangaskhan",
+      "form": null,
+      "displayName": "Kangaskhan",
+      "slug": "kangaskhan",
+      "detailUrl": "https://pokemondb.net/pokedex/kangaskhan",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/115.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/kangaskhan.avif",
+      "stats": {
+        "total": 490,
+        "hp": 105,
+        "attack": 95,
+        "defense": 80,
+        "specialAttack": 40,
+        "specialDefense": 80,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 115,
+      "dexNumberFormatted": "#0115",
+      "name": "Kangaskhan",
+      "form": "Mega Kangaskhan",
+      "displayName": "Kangaskhan (Mega Kangaskhan)",
+      "slug": "kangaskhan",
+      "detailUrl": "https://pokemondb.net/pokedex/kangaskhan",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/115-Mega.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/kangaskhan-mega.avif",
+      "stats": {
+        "total": 590,
+        "hp": 105,
+        "attack": 125,
+        "defense": 100,
+        "specialAttack": 60,
+        "specialDefense": 100,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 116,
+      "dexNumberFormatted": "#0116",
+      "name": "Horsea",
+      "form": null,
+      "displayName": "Horsea",
+      "slug": "horsea",
+      "detailUrl": "https://pokemondb.net/pokedex/horsea",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/116.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/horsea.avif",
+      "stats": {
+        "total": 295,
+        "hp": 30,
+        "attack": 40,
+        "defense": 70,
+        "specialAttack": 70,
+        "specialDefense": 25,
+        "speed": 60
+      }
+    },
+    {
+      "dexNumber": 117,
+      "dexNumberFormatted": "#0117",
+      "name": "Seadra",
+      "form": null,
+      "displayName": "Seadra",
+      "slug": "seadra",
+      "detailUrl": "https://pokemondb.net/pokedex/seadra",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/117.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/seadra.avif",
+      "stats": {
+        "total": 440,
+        "hp": 55,
+        "attack": 65,
+        "defense": 95,
+        "specialAttack": 95,
+        "specialDefense": 45,
+        "speed": 85
+      }
+    },
+    {
+      "dexNumber": 118,
+      "dexNumberFormatted": "#0118",
+      "name": "Goldeen",
+      "form": null,
+      "displayName": "Goldeen",
+      "slug": "goldeen",
+      "detailUrl": "https://pokemondb.net/pokedex/goldeen",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/118.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/goldeen.avif",
+      "stats": {
+        "total": 320,
+        "hp": 45,
+        "attack": 67,
+        "defense": 60,
+        "specialAttack": 35,
+        "specialDefense": 50,
+        "speed": 63
+      }
+    },
+    {
+      "dexNumber": 119,
+      "dexNumberFormatted": "#0119",
+      "name": "Seaking",
+      "form": null,
+      "displayName": "Seaking",
+      "slug": "seaking",
+      "detailUrl": "https://pokemondb.net/pokedex/seaking",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/119.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/seaking.avif",
+      "stats": {
+        "total": 450,
+        "hp": 80,
+        "attack": 92,
+        "defense": 65,
+        "specialAttack": 65,
+        "specialDefense": 80,
+        "speed": 68
+      }
+    },
+    {
+      "dexNumber": 120,
+      "dexNumberFormatted": "#0120",
+      "name": "Staryu",
+      "form": null,
+      "displayName": "Staryu",
+      "slug": "staryu",
+      "detailUrl": "https://pokemondb.net/pokedex/staryu",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/120.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/staryu.avif",
+      "stats": {
+        "total": 340,
+        "hp": 30,
+        "attack": 45,
+        "defense": 55,
+        "specialAttack": 70,
+        "specialDefense": 55,
+        "speed": 85
+      }
+    },
+    {
+      "dexNumber": 121,
+      "dexNumberFormatted": "#0121",
+      "name": "Starmie",
+      "form": null,
+      "displayName": "Starmie",
+      "slug": "starmie",
+      "detailUrl": "https://pokemondb.net/pokedex/starmie",
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/121.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/starmie.avif",
+      "stats": {
+        "total": 520,
+        "hp": 60,
+        "attack": 75,
+        "defense": 85,
+        "specialAttack": 100,
+        "specialDefense": 85,
+        "speed": 115
+      }
+    },
+    {
+      "dexNumber": 122,
+      "dexNumberFormatted": "#0122",
+      "name": "Mr. Mime",
+      "form": null,
+      "displayName": "Mr. Mime",
+      "slug": "mr-mime",
+      "detailUrl": "https://pokemondb.net/pokedex/mr-mime",
+      "types": [
+        "Psychic",
+        "Fairy"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/122-Mime.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/mr-mime.avif",
+      "stats": {
+        "total": 460,
+        "hp": 40,
+        "attack": 45,
+        "defense": 65,
+        "specialAttack": 100,
+        "specialDefense": 120,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 122,
+      "dexNumberFormatted": "#0122",
+      "name": "Mr. Mime",
+      "form": "Galarian Mr. Mime",
+      "displayName": "Mr. Mime (Galarian Mr. Mime)",
+      "slug": "mr-mime",
+      "detailUrl": "https://pokemondb.net/pokedex/mr-mime",
+      "types": [
+        "Ice",
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/122-Mime-Galar.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/mr-mime-galarian.avif",
+      "stats": {
+        "total": 460,
+        "hp": 50,
+        "attack": 65,
+        "defense": 65,
+        "specialAttack": 90,
+        "specialDefense": 90,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 123,
+      "dexNumberFormatted": "#0123",
+      "name": "Scyther",
+      "form": null,
+      "displayName": "Scyther",
+      "slug": "scyther",
+      "detailUrl": "https://pokemondb.net/pokedex/scyther",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/123.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/scyther.avif",
+      "stats": {
+        "total": 500,
+        "hp": 70,
+        "attack": 110,
+        "defense": 80,
+        "specialAttack": 55,
+        "specialDefense": 80,
+        "speed": 105
+      }
+    },
+    {
+      "dexNumber": 124,
+      "dexNumberFormatted": "#0124",
+      "name": "Jynx",
+      "form": null,
+      "displayName": "Jynx",
+      "slug": "jynx",
+      "detailUrl": "https://pokemondb.net/pokedex/jynx",
+      "types": [
+        "Ice",
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/124.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/jynx.avif",
+      "stats": {
+        "total": 455,
+        "hp": 65,
+        "attack": 50,
+        "defense": 35,
+        "specialAttack": 115,
+        "specialDefense": 95,
+        "speed": 95
+      }
+    },
+    {
+      "dexNumber": 125,
+      "dexNumberFormatted": "#0125",
+      "name": "Electabuzz",
+      "form": null,
+      "displayName": "Electabuzz",
+      "slug": "electabuzz",
+      "detailUrl": "https://pokemondb.net/pokedex/electabuzz",
+      "types": [
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/125.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/electabuzz.avif",
+      "stats": {
+        "total": 490,
+        "hp": 65,
+        "attack": 83,
+        "defense": 57,
+        "specialAttack": 95,
+        "specialDefense": 85,
+        "speed": 105
+      }
+    },
+    {
+      "dexNumber": 126,
+      "dexNumberFormatted": "#0126",
+      "name": "Magmar",
+      "form": null,
+      "displayName": "Magmar",
+      "slug": "magmar",
+      "detailUrl": "https://pokemondb.net/pokedex/magmar",
+      "types": [
+        "Fire"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/126.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/magmar.avif",
+      "stats": {
+        "total": 495,
+        "hp": 65,
+        "attack": 95,
+        "defense": 57,
+        "specialAttack": 100,
+        "specialDefense": 85,
+        "speed": 93
+      }
+    },
+    {
+      "dexNumber": 127,
+      "dexNumberFormatted": "#0127",
+      "name": "Pinsir",
+      "form": null,
+      "displayName": "Pinsir",
+      "slug": "pinsir",
+      "detailUrl": "https://pokemondb.net/pokedex/pinsir",
+      "types": [
+        "Bug"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/127.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/pinsir.avif",
+      "stats": {
+        "total": 500,
+        "hp": 65,
+        "attack": 125,
+        "defense": 100,
+        "specialAttack": 55,
+        "specialDefense": 70,
+        "speed": 85
+      }
+    },
+    {
+      "dexNumber": 127,
+      "dexNumberFormatted": "#0127",
+      "name": "Pinsir",
+      "form": "Mega Pinsir",
+      "displayName": "Pinsir (Mega Pinsir)",
+      "slug": "pinsir",
+      "detailUrl": "https://pokemondb.net/pokedex/pinsir",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/127-Mega.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/pinsir-mega.avif",
+      "stats": {
+        "total": 600,
+        "hp": 65,
+        "attack": 155,
+        "defense": 120,
+        "specialAttack": 65,
+        "specialDefense": 90,
+        "speed": 105
+      }
+    },
+    {
+      "dexNumber": 128,
+      "dexNumberFormatted": "#0128",
+      "name": "Tauros",
+      "form": null,
+      "displayName": "Tauros",
+      "slug": "tauros",
+      "detailUrl": "https://pokemondb.net/pokedex/tauros",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/128.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/tauros.avif",
+      "stats": {
+        "total": 490,
+        "hp": 75,
+        "attack": 100,
+        "defense": 95,
+        "specialAttack": 40,
+        "specialDefense": 70,
+        "speed": 110
+      }
+    },
+    {
+      "dexNumber": 128,
+      "dexNumberFormatted": "#0128",
+      "name": "Tauros",
+      "form": "Combat Breed",
+      "displayName": "Tauros (Combat Breed)",
+      "slug": "tauros",
+      "detailUrl": "https://pokemondb.net/pokedex/tauros",
+      "types": [
+        "Fighting"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/128-Paldea-Combat.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/tauros-paldean-combat.avif",
+      "stats": {
+        "total": 490,
+        "hp": 75,
+        "attack": 110,
+        "defense": 105,
+        "specialAttack": 30,
+        "specialDefense": 70,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 128,
+      "dexNumberFormatted": "#0128",
+      "name": "Tauros",
+      "form": "Blaze Breed",
+      "displayName": "Tauros (Blaze Breed)",
+      "slug": "tauros",
+      "detailUrl": "https://pokemondb.net/pokedex/tauros",
+      "types": [
+        "Fighting",
+        "Fire"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/128-Paldea-Blaze.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/tauros-paldean-blaze.avif",
+      "stats": {
+        "total": 490,
+        "hp": 75,
+        "attack": 110,
+        "defense": 105,
+        "specialAttack": 30,
+        "specialDefense": 70,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 128,
+      "dexNumberFormatted": "#0128",
+      "name": "Tauros",
+      "form": "Aqua Breed",
+      "displayName": "Tauros (Aqua Breed)",
+      "slug": "tauros",
+      "detailUrl": "https://pokemondb.net/pokedex/tauros",
+      "types": [
+        "Fighting",
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/128-Paldea-Aqua.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/tauros-paldean-aqua.avif",
+      "stats": {
+        "total": 490,
+        "hp": 75,
+        "attack": 110,
+        "defense": 105,
+        "specialAttack": 30,
+        "specialDefense": 70,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 129,
+      "dexNumberFormatted": "#0129",
+      "name": "Magikarp",
+      "form": null,
+      "displayName": "Magikarp",
+      "slug": "magikarp",
+      "detailUrl": "https://pokemondb.net/pokedex/magikarp",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/129.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/magikarp.avif",
+      "stats": {
+        "total": 200,
+        "hp": 20,
+        "attack": 10,
+        "defense": 55,
+        "specialAttack": 15,
+        "specialDefense": 20,
+        "speed": 80
+      }
+    },
+    {
+      "dexNumber": 130,
+      "dexNumberFormatted": "#0130",
+      "name": "Gyarados",
+      "form": null,
+      "displayName": "Gyarados",
+      "slug": "gyarados",
+      "detailUrl": "https://pokemondb.net/pokedex/gyarados",
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/130.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/gyarados.avif",
+      "stats": {
+        "total": 540,
+        "hp": 95,
+        "attack": 125,
+        "defense": 79,
+        "specialAttack": 60,
+        "specialDefense": 100,
+        "speed": 81
+      }
+    },
+    {
+      "dexNumber": 130,
+      "dexNumberFormatted": "#0130",
+      "name": "Gyarados",
+      "form": "Mega Gyarados",
+      "displayName": "Gyarados (Mega Gyarados)",
+      "slug": "gyarados",
+      "detailUrl": "https://pokemondb.net/pokedex/gyarados",
+      "types": [
+        "Water",
+        "Dark"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/130-Mega.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/gyarados-mega.avif",
+      "stats": {
+        "total": 640,
+        "hp": 95,
+        "attack": 155,
+        "defense": 109,
+        "specialAttack": 70,
+        "specialDefense": 130,
+        "speed": 81
+      }
+    },
+    {
+      "dexNumber": 131,
+      "dexNumberFormatted": "#0131",
+      "name": "Lapras",
+      "form": null,
+      "displayName": "Lapras",
+      "slug": "lapras",
+      "detailUrl": "https://pokemondb.net/pokedex/lapras",
+      "types": [
+        "Water",
+        "Ice"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/131.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/lapras.avif",
+      "stats": {
+        "total": 535,
+        "hp": 130,
+        "attack": 85,
+        "defense": 80,
+        "specialAttack": 85,
+        "specialDefense": 95,
+        "speed": 60
+      }
+    },
+    {
+      "dexNumber": 132,
+      "dexNumberFormatted": "#0132",
+      "name": "Ditto",
+      "form": null,
+      "displayName": "Ditto",
+      "slug": "ditto",
+      "detailUrl": "https://pokemondb.net/pokedex/ditto",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/132.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/ditto.avif",
+      "stats": {
+        "total": 288,
+        "hp": 48,
+        "attack": 48,
+        "defense": 48,
+        "specialAttack": 48,
+        "specialDefense": 48,
+        "speed": 48
+      }
+    },
+    {
+      "dexNumber": 133,
+      "dexNumberFormatted": "#0133",
+      "name": "Eevee",
+      "form": null,
+      "displayName": "Eevee",
+      "slug": "eevee",
+      "detailUrl": "https://pokemondb.net/pokedex/eevee",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/133.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/eevee.avif",
+      "stats": {
+        "total": 325,
+        "hp": 55,
+        "attack": 55,
+        "defense": 50,
+        "specialAttack": 45,
+        "specialDefense": 65,
+        "speed": 55
+      }
+    },
+    {
+      "dexNumber": 133,
+      "dexNumberFormatted": "#0133",
+      "name": "Eevee",
+      "form": "Partner Eevee",
+      "displayName": "Eevee (Partner Eevee)",
+      "slug": "eevee",
+      "detailUrl": "https://pokemondb.net/pokedex/eevee",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/133-Lets-Go.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/eevee-lets-go.avif",
+      "stats": {
+        "total": 435,
+        "hp": 65,
+        "attack": 75,
+        "defense": 70,
+        "specialAttack": 65,
+        "specialDefense": 85,
+        "speed": 75
+      }
+    },
+    {
+      "dexNumber": 134,
+      "dexNumberFormatted": "#0134",
+      "name": "Vaporeon",
+      "form": null,
+      "displayName": "Vaporeon",
+      "slug": "vaporeon",
+      "detailUrl": "https://pokemondb.net/pokedex/vaporeon",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/134.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/vaporeon.avif",
+      "stats": {
+        "total": 525,
+        "hp": 130,
+        "attack": 65,
+        "defense": 60,
+        "specialAttack": 110,
+        "specialDefense": 95,
+        "speed": 65
+      }
+    },
+    {
+      "dexNumber": 135,
+      "dexNumberFormatted": "#0135",
+      "name": "Jolteon",
+      "form": null,
+      "displayName": "Jolteon",
+      "slug": "jolteon",
+      "detailUrl": "https://pokemondb.net/pokedex/jolteon",
+      "types": [
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/135.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/jolteon.avif",
+      "stats": {
+        "total": 525,
+        "hp": 65,
+        "attack": 65,
+        "defense": 60,
+        "specialAttack": 110,
+        "specialDefense": 95,
+        "speed": 130
+      }
+    },
+    {
+      "dexNumber": 136,
+      "dexNumberFormatted": "#0136",
+      "name": "Flareon",
+      "form": null,
+      "displayName": "Flareon",
+      "slug": "flareon",
+      "detailUrl": "https://pokemondb.net/pokedex/flareon",
+      "types": [
+        "Fire"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/136.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/flareon.avif",
+      "stats": {
+        "total": 525,
+        "hp": 65,
+        "attack": 130,
+        "defense": 60,
+        "specialAttack": 95,
+        "specialDefense": 110,
+        "speed": 65
+      }
+    },
+    {
+      "dexNumber": 137,
+      "dexNumberFormatted": "#0137",
+      "name": "Porygon",
+      "form": null,
+      "displayName": "Porygon",
+      "slug": "porygon",
+      "detailUrl": "https://pokemondb.net/pokedex/porygon",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/137.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/porygon.avif",
+      "stats": {
+        "total": 395,
+        "hp": 65,
+        "attack": 60,
+        "defense": 70,
+        "specialAttack": 85,
+        "specialDefense": 75,
+        "speed": 40
+      }
+    },
+    {
+      "dexNumber": 138,
+      "dexNumberFormatted": "#0138",
+      "name": "Omanyte",
+      "form": null,
+      "displayName": "Omanyte",
+      "slug": "omanyte",
+      "detailUrl": "https://pokemondb.net/pokedex/omanyte",
+      "types": [
+        "Rock",
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/138.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/omanyte.avif",
+      "stats": {
+        "total": 355,
+        "hp": 35,
+        "attack": 40,
+        "defense": 100,
+        "specialAttack": 90,
+        "specialDefense": 55,
+        "speed": 35
+      }
+    },
+    {
+      "dexNumber": 139,
+      "dexNumberFormatted": "#0139",
+      "name": "Omastar",
+      "form": null,
+      "displayName": "Omastar",
+      "slug": "omastar",
+      "detailUrl": "https://pokemondb.net/pokedex/omastar",
+      "types": [
+        "Rock",
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/139.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/omastar.avif",
+      "stats": {
+        "total": 495,
+        "hp": 70,
+        "attack": 60,
+        "defense": 125,
+        "specialAttack": 115,
+        "specialDefense": 70,
+        "speed": 55
+      }
+    },
+    {
+      "dexNumber": 140,
+      "dexNumberFormatted": "#0140",
+      "name": "Kabuto",
+      "form": null,
+      "displayName": "Kabuto",
+      "slug": "kabuto",
+      "detailUrl": "https://pokemondb.net/pokedex/kabuto",
+      "types": [
+        "Rock",
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/140.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/kabuto.avif",
+      "stats": {
+        "total": 355,
+        "hp": 30,
+        "attack": 80,
+        "defense": 90,
+        "specialAttack": 55,
+        "specialDefense": 45,
+        "speed": 55
+      }
+    },
+    {
+      "dexNumber": 141,
+      "dexNumberFormatted": "#0141",
+      "name": "Kabutops",
+      "form": null,
+      "displayName": "Kabutops",
+      "slug": "kabutops",
+      "detailUrl": "https://pokemondb.net/pokedex/kabutops",
+      "types": [
+        "Rock",
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/141.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/kabutops.avif",
+      "stats": {
+        "total": 495,
+        "hp": 60,
+        "attack": 115,
+        "defense": 105,
+        "specialAttack": 65,
+        "specialDefense": 70,
+        "speed": 80
+      }
+    },
+    {
+      "dexNumber": 142,
+      "dexNumberFormatted": "#0142",
+      "name": "Aerodactyl",
+      "form": null,
+      "displayName": "Aerodactyl",
+      "slug": "aerodactyl",
+      "detailUrl": "https://pokemondb.net/pokedex/aerodactyl",
+      "types": [
+        "Rock",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/142.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/aerodactyl.avif",
+      "stats": {
+        "total": 515,
+        "hp": 80,
+        "attack": 105,
+        "defense": 65,
+        "specialAttack": 60,
+        "specialDefense": 75,
+        "speed": 130
+      }
+    },
+    {
+      "dexNumber": 142,
+      "dexNumberFormatted": "#0142",
+      "name": "Aerodactyl",
+      "form": "Mega Aerodactyl",
+      "displayName": "Aerodactyl (Mega Aerodactyl)",
+      "slug": "aerodactyl",
+      "detailUrl": "https://pokemondb.net/pokedex/aerodactyl",
+      "types": [
+        "Rock",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/142-Mega.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/aerodactyl-mega.avif",
+      "stats": {
+        "total": 615,
+        "hp": 80,
+        "attack": 135,
+        "defense": 85,
+        "specialAttack": 70,
+        "specialDefense": 95,
+        "speed": 150
+      }
+    },
+    {
+      "dexNumber": 143,
+      "dexNumberFormatted": "#0143",
+      "name": "Snorlax",
+      "form": null,
+      "displayName": "Snorlax",
+      "slug": "snorlax",
+      "detailUrl": "https://pokemondb.net/pokedex/snorlax",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/143.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/snorlax.avif",
+      "stats": {
+        "total": 540,
+        "hp": 160,
+        "attack": 110,
+        "defense": 65,
+        "specialAttack": 65,
+        "specialDefense": 110,
+        "speed": 30
+      }
+    },
+    {
+      "dexNumber": 144,
+      "dexNumberFormatted": "#0144",
+      "name": "Articuno",
+      "form": null,
+      "displayName": "Articuno",
+      "slug": "articuno",
+      "detailUrl": "https://pokemondb.net/pokedex/articuno",
+      "types": [
+        "Ice",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/144.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/articuno.avif",
+      "stats": {
+        "total": 580,
+        "hp": 90,
+        "attack": 85,
+        "defense": 100,
+        "specialAttack": 95,
+        "specialDefense": 125,
+        "speed": 85
+      }
+    },
+    {
+      "dexNumber": 144,
+      "dexNumberFormatted": "#0144",
+      "name": "Articuno",
+      "form": "Galarian Articuno",
+      "displayName": "Articuno (Galarian Articuno)",
+      "slug": "articuno",
+      "detailUrl": "https://pokemondb.net/pokedex/articuno",
+      "types": [
+        "Psychic",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/144-Galar.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/articuno-galarian.avif",
+      "stats": {
+        "total": 580,
+        "hp": 90,
+        "attack": 85,
+        "defense": 85,
+        "specialAttack": 125,
+        "specialDefense": 100,
+        "speed": 95
+      }
+    },
+    {
+      "dexNumber": 145,
+      "dexNumberFormatted": "#0145",
+      "name": "Zapdos",
+      "form": null,
+      "displayName": "Zapdos",
+      "slug": "zapdos",
+      "detailUrl": "https://pokemondb.net/pokedex/zapdos",
+      "types": [
+        "Electric",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/145.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/zapdos.avif",
+      "stats": {
+        "total": 580,
+        "hp": 90,
+        "attack": 90,
+        "defense": 85,
+        "specialAttack": 125,
+        "specialDefense": 90,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 145,
+      "dexNumberFormatted": "#0145",
+      "name": "Zapdos",
+      "form": "Galarian Zapdos",
+      "displayName": "Zapdos (Galarian Zapdos)",
+      "slug": "zapdos",
+      "detailUrl": "https://pokemondb.net/pokedex/zapdos",
+      "types": [
+        "Fighting",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/145-Galar.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/zapdos-galarian.avif",
+      "stats": {
+        "total": 580,
+        "hp": 90,
+        "attack": 125,
+        "defense": 90,
+        "specialAttack": 85,
+        "specialDefense": 90,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 146,
+      "dexNumberFormatted": "#0146",
+      "name": "Moltres",
+      "form": null,
+      "displayName": "Moltres",
+      "slug": "moltres",
+      "detailUrl": "https://pokemondb.net/pokedex/moltres",
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/146.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/moltres.avif",
+      "stats": {
+        "total": 580,
+        "hp": 90,
+        "attack": 100,
+        "defense": 90,
+        "specialAttack": 125,
+        "specialDefense": 85,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 146,
+      "dexNumberFormatted": "#0146",
+      "name": "Moltres",
+      "form": "Galarian Moltres",
+      "displayName": "Moltres (Galarian Moltres)",
+      "slug": "moltres",
+      "detailUrl": "https://pokemondb.net/pokedex/moltres",
+      "types": [
+        "Dark",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/146-Galar.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/moltres-galarian.avif",
+      "stats": {
+        "total": 580,
+        "hp": 90,
+        "attack": 85,
+        "defense": 90,
+        "specialAttack": 100,
+        "specialDefense": 125,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 147,
+      "dexNumberFormatted": "#0147",
+      "name": "Dratini",
+      "form": null,
+      "displayName": "Dratini",
+      "slug": "dratini",
+      "detailUrl": "https://pokemondb.net/pokedex/dratini",
+      "types": [
+        "Dragon"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/147.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/dratini.avif",
+      "stats": {
+        "total": 300,
+        "hp": 41,
+        "attack": 64,
+        "defense": 45,
+        "specialAttack": 50,
+        "specialDefense": 50,
+        "speed": 50
+      }
+    },
+    {
+      "dexNumber": 148,
+      "dexNumberFormatted": "#0148",
+      "name": "Dragonair",
+      "form": null,
+      "displayName": "Dragonair",
+      "slug": "dragonair",
+      "detailUrl": "https://pokemondb.net/pokedex/dragonair",
+      "types": [
+        "Dragon"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/148.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/dragonair.avif",
+      "stats": {
+        "total": 420,
+        "hp": 61,
+        "attack": 84,
+        "defense": 65,
+        "specialAttack": 70,
+        "specialDefense": 70,
+        "speed": 70
+      }
+    },
+    {
+      "dexNumber": 149,
+      "dexNumberFormatted": "#0149",
+      "name": "Dragonite",
+      "form": null,
+      "displayName": "Dragonite",
+      "slug": "dragonite",
+      "detailUrl": "https://pokemondb.net/pokedex/dragonite",
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/149.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/dragonite.avif",
+      "stats": {
+        "total": 600,
+        "hp": 91,
+        "attack": 134,
+        "defense": 95,
+        "specialAttack": 100,
+        "specialDefense": 100,
+        "speed": 80
+      }
+    },
+    {
+      "dexNumber": 149,
+      "dexNumberFormatted": "#0149",
+      "name": "Dragonite",
+      "form": "Mega Dragonite",
+      "displayName": "Dragonite (Mega Dragonite)",
+      "slug": "dragonite",
+      "detailUrl": "https://pokemondb.net/pokedex/dragonite",
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/149.png",
+      "imageAvifUrl": null,
+      "stats": {
+        "total": 700,
+        "hp": 91,
+        "attack": 124,
+        "defense": 115,
+        "specialAttack": 145,
+        "specialDefense": 125,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 150,
+      "dexNumberFormatted": "#0150",
+      "name": "Mewtwo",
+      "form": null,
+      "displayName": "Mewtwo",
+      "slug": "mewtwo",
+      "detailUrl": "https://pokemondb.net/pokedex/mewtwo",
+      "types": [
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/150.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/mewtwo.avif",
+      "stats": {
+        "total": 680,
+        "hp": 106,
+        "attack": 110,
+        "defense": 90,
+        "specialAttack": 154,
+        "specialDefense": 90,
+        "speed": 130
+      }
+    },
+    {
+      "dexNumber": 150,
+      "dexNumberFormatted": "#0150",
+      "name": "Mewtwo",
+      "form": "Mega Mewtwo X",
+      "displayName": "Mewtwo (Mega Mewtwo X)",
+      "slug": "mewtwo",
+      "detailUrl": "https://pokemondb.net/pokedex/mewtwo",
+      "types": [
+        "Psychic",
+        "Fighting"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/150-Mega-X.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/mewtwo-mega-x.avif",
+      "stats": {
+        "total": 780,
+        "hp": 106,
+        "attack": 190,
+        "defense": 100,
+        "specialAttack": 154,
+        "specialDefense": 100,
+        "speed": 130
+      }
+    },
+    {
+      "dexNumber": 150,
+      "dexNumberFormatted": "#0150",
+      "name": "Mewtwo",
+      "form": "Mega Mewtwo Y",
+      "displayName": "Mewtwo (Mega Mewtwo Y)",
+      "slug": "mewtwo",
+      "detailUrl": "https://pokemondb.net/pokedex/mewtwo",
+      "types": [
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/150-Mega-Y.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/mewtwo-mega-y.avif",
+      "stats": {
+        "total": 780,
+        "hp": 106,
+        "attack": 150,
+        "defense": 70,
+        "specialAttack": 194,
+        "specialDefense": 120,
+        "speed": 140
+      }
+    },
+    {
+      "dexNumber": 151,
+      "dexNumberFormatted": "#0151",
+      "name": "Mew",
+      "form": null,
+      "displayName": "Mew",
+      "slug": "mew",
+      "detailUrl": "https://pokemondb.net/pokedex/mew",
+      "types": [
+        "Psychic"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/151.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/mew.avif",
+      "stats": {
+        "total": 600,
+        "hp": 100,
+        "attack": 100,
+        "defense": 100,
+        "specialAttack": 100,
+        "specialDefense": 100,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 152,
+      "dexNumberFormatted": "#0152",
+      "name": "Chikorita",
+      "form": null,
+      "displayName": "Chikorita",
+      "slug": "chikorita",
+      "detailUrl": "https://pokemondb.net/pokedex/chikorita",
+      "types": [
+        "Grass"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/152.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/chikorita.avif",
+      "stats": {
+        "total": 318,
+        "hp": 45,
+        "attack": 49,
+        "defense": 65,
+        "specialAttack": 49,
+        "specialDefense": 65,
+        "speed": 45
+      }
+    },
+    {
+      "dexNumber": 153,
+      "dexNumberFormatted": "#0153",
+      "name": "Bayleef",
+      "form": null,
+      "displayName": "Bayleef",
+      "slug": "bayleef",
+      "detailUrl": "https://pokemondb.net/pokedex/bayleef",
+      "types": [
+        "Grass"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/153.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/bayleef.avif",
+      "stats": {
+        "total": 405,
+        "hp": 60,
+        "attack": 62,
+        "defense": 80,
+        "specialAttack": 63,
+        "specialDefense": 80,
+        "speed": 60
+      }
+    },
+    {
+      "dexNumber": 154,
+      "dexNumberFormatted": "#0154",
+      "name": "Meganium",
+      "form": null,
+      "displayName": "Meganium",
+      "slug": "meganium",
+      "detailUrl": "https://pokemondb.net/pokedex/meganium",
+      "types": [
+        "Grass"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/154.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/meganium.avif",
+      "stats": {
+        "total": 525,
+        "hp": 80,
+        "attack": 82,
+        "defense": 100,
+        "specialAttack": 83,
+        "specialDefense": 100,
+        "speed": 80
+      }
+    },
+    {
+      "dexNumber": 155,
+      "dexNumberFormatted": "#0155",
+      "name": "Cyndaquil",
+      "form": null,
+      "displayName": "Cyndaquil",
+      "slug": "cyndaquil",
+      "detailUrl": "https://pokemondb.net/pokedex/cyndaquil",
+      "types": [
+        "Fire"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/155.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/cyndaquil.avif",
+      "stats": {
+        "total": 309,
+        "hp": 39,
+        "attack": 52,
+        "defense": 43,
+        "specialAttack": 60,
+        "specialDefense": 50,
+        "speed": 65
+      }
+    },
+    {
+      "dexNumber": 156,
+      "dexNumberFormatted": "#0156",
+      "name": "Quilava",
+      "form": null,
+      "displayName": "Quilava",
+      "slug": "quilava",
+      "detailUrl": "https://pokemondb.net/pokedex/quilava",
+      "types": [
+        "Fire"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/156.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/quilava.avif",
+      "stats": {
+        "total": 405,
+        "hp": 58,
+        "attack": 64,
+        "defense": 58,
+        "specialAttack": 80,
+        "specialDefense": 65,
+        "speed": 80
+      }
+    },
+    {
+      "dexNumber": 157,
+      "dexNumberFormatted": "#0157",
+      "name": "Typhlosion",
+      "form": null,
+      "displayName": "Typhlosion",
+      "slug": "typhlosion",
+      "detailUrl": "https://pokemondb.net/pokedex/typhlosion",
+      "types": [
+        "Fire"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/157.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/typhlosion.avif",
+      "stats": {
+        "total": 534,
+        "hp": 78,
+        "attack": 84,
+        "defense": 78,
+        "specialAttack": 109,
+        "specialDefense": 85,
+        "speed": 100
+      }
+    },
+    {
+      "dexNumber": 157,
+      "dexNumberFormatted": "#0157",
+      "name": "Typhlosion",
+      "form": "Hisuian Typhlosion",
+      "displayName": "Typhlosion (Hisuian Typhlosion)",
+      "slug": "typhlosion",
+      "detailUrl": "https://pokemondb.net/pokedex/typhlosion",
+      "types": [
+        "Fire",
+        "Ghost"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/157-Hisui.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/typhlosion-hisuian.avif",
+      "stats": {
+        "total": 534,
+        "hp": 73,
+        "attack": 84,
+        "defense": 78,
+        "specialAttack": 119,
+        "specialDefense": 85,
+        "speed": 95
+      }
+    },
+    {
+      "dexNumber": 158,
+      "dexNumberFormatted": "#0158",
+      "name": "Totodile",
+      "form": null,
+      "displayName": "Totodile",
+      "slug": "totodile",
+      "detailUrl": "https://pokemondb.net/pokedex/totodile",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/158.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/totodile.avif",
+      "stats": {
+        "total": 314,
+        "hp": 50,
+        "attack": 65,
+        "defense": 64,
+        "specialAttack": 44,
+        "specialDefense": 48,
+        "speed": 43
+      }
+    },
+    {
+      "dexNumber": 159,
+      "dexNumberFormatted": "#0159",
+      "name": "Croconaw",
+      "form": null,
+      "displayName": "Croconaw",
+      "slug": "croconaw",
+      "detailUrl": "https://pokemondb.net/pokedex/croconaw",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/159.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/croconaw.avif",
+      "stats": {
+        "total": 405,
+        "hp": 65,
+        "attack": 80,
+        "defense": 80,
+        "specialAttack": 59,
+        "specialDefense": 63,
+        "speed": 58
+      }
+    },
+    {
+      "dexNumber": 160,
+      "dexNumberFormatted": "#0160",
+      "name": "Feraligatr",
+      "form": null,
+      "displayName": "Feraligatr",
+      "slug": "feraligatr",
+      "detailUrl": "https://pokemondb.net/pokedex/feraligatr",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/160.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/feraligatr.avif",
+      "stats": {
+        "total": 530,
+        "hp": 85,
+        "attack": 105,
+        "defense": 100,
+        "specialAttack": 79,
+        "specialDefense": 83,
+        "speed": 78
+      }
+    },
+    {
+      "dexNumber": 161,
+      "dexNumberFormatted": "#0161",
+      "name": "Sentret",
+      "form": null,
+      "displayName": "Sentret",
+      "slug": "sentret",
+      "detailUrl": "https://pokemondb.net/pokedex/sentret",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/161.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/sentret.avif",
+      "stats": {
+        "total": 215,
+        "hp": 35,
+        "attack": 46,
+        "defense": 34,
+        "specialAttack": 35,
+        "specialDefense": 45,
+        "speed": 20
+      }
+    },
+    {
+      "dexNumber": 162,
+      "dexNumberFormatted": "#0162",
+      "name": "Furret",
+      "form": null,
+      "displayName": "Furret",
+      "slug": "furret",
+      "detailUrl": "https://pokemondb.net/pokedex/furret",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/162.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/furret.avif",
+      "stats": {
+        "total": 415,
+        "hp": 85,
+        "attack": 76,
+        "defense": 64,
+        "specialAttack": 45,
+        "specialDefense": 55,
+        "speed": 90
+      }
+    },
+    {
+      "dexNumber": 163,
+      "dexNumberFormatted": "#0163",
+      "name": "Hoothoot",
+      "form": null,
+      "displayName": "Hoothoot",
+      "slug": "hoothoot",
+      "detailUrl": "https://pokemondb.net/pokedex/hoothoot",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/163.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/hoothoot.avif",
+      "stats": {
+        "total": 262,
+        "hp": 60,
+        "attack": 30,
+        "defense": 30,
+        "specialAttack": 36,
+        "specialDefense": 56,
+        "speed": 50
+      }
+    },
+    {
+      "dexNumber": 164,
+      "dexNumberFormatted": "#0164",
+      "name": "Noctowl",
+      "form": null,
+      "displayName": "Noctowl",
+      "slug": "noctowl",
+      "detailUrl": "https://pokemondb.net/pokedex/noctowl",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/164.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/noctowl.avif",
+      "stats": {
+        "total": 452,
+        "hp": 100,
+        "attack": 50,
+        "defense": 50,
+        "specialAttack": 86,
+        "specialDefense": 96,
+        "speed": 70
+      }
+    },
+    {
+      "dexNumber": 165,
+      "dexNumberFormatted": "#0165",
+      "name": "Ledyba",
+      "form": null,
+      "displayName": "Ledyba",
+      "slug": "ledyba",
+      "detailUrl": "https://pokemondb.net/pokedex/ledyba",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/165.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/ledyba.avif",
+      "stats": {
+        "total": 265,
+        "hp": 40,
+        "attack": 20,
+        "defense": 30,
+        "specialAttack": 40,
+        "specialDefense": 80,
+        "speed": 55
+      }
+    },
+    {
+      "dexNumber": 166,
+      "dexNumberFormatted": "#0166",
+      "name": "Ledian",
+      "form": null,
+      "displayName": "Ledian",
+      "slug": "ledian",
+      "detailUrl": "https://pokemondb.net/pokedex/ledian",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/166.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/ledian.avif",
+      "stats": {
+        "total": 390,
+        "hp": 55,
+        "attack": 35,
+        "defense": 50,
+        "specialAttack": 55,
+        "specialDefense": 110,
+        "speed": 85
+      }
+    },
+    {
+      "dexNumber": 167,
+      "dexNumberFormatted": "#0167",
+      "name": "Spinarak",
+      "form": null,
+      "displayName": "Spinarak",
+      "slug": "spinarak",
+      "detailUrl": "https://pokemondb.net/pokedex/spinarak",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/167.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/spinarak.avif",
+      "stats": {
+        "total": 250,
+        "hp": 40,
+        "attack": 60,
+        "defense": 40,
+        "specialAttack": 40,
+        "specialDefense": 40,
+        "speed": 30
+      }
+    },
+    {
+      "dexNumber": 168,
+      "dexNumberFormatted": "#0168",
+      "name": "Ariados",
+      "form": null,
+      "displayName": "Ariados",
+      "slug": "ariados",
+      "detailUrl": "https://pokemondb.net/pokedex/ariados",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/168.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/ariados.avif",
+      "stats": {
+        "total": 400,
+        "hp": 70,
+        "attack": 90,
+        "defense": 70,
+        "specialAttack": 60,
+        "specialDefense": 70,
+        "speed": 40
+      }
+    },
+    {
+      "dexNumber": 169,
+      "dexNumberFormatted": "#0169",
+      "name": "Crobat",
+      "form": null,
+      "displayName": "Crobat",
+      "slug": "crobat",
+      "detailUrl": "https://pokemondb.net/pokedex/crobat",
+      "types": [
+        "Poison",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/169.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/crobat.avif",
+      "stats": {
+        "total": 535,
+        "hp": 85,
+        "attack": 90,
+        "defense": 80,
+        "specialAttack": 70,
+        "specialDefense": 80,
+        "speed": 130
+      }
+    },
+    {
+      "dexNumber": 170,
+      "dexNumberFormatted": "#0170",
+      "name": "Chinchou",
+      "form": null,
+      "displayName": "Chinchou",
+      "slug": "chinchou",
+      "detailUrl": "https://pokemondb.net/pokedex/chinchou",
+      "types": [
+        "Water",
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/170.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/chinchou.avif",
+      "stats": {
+        "total": 330,
+        "hp": 75,
+        "attack": 38,
+        "defense": 38,
+        "specialAttack": 56,
+        "specialDefense": 56,
+        "speed": 67
+      }
+    },
+    {
+      "dexNumber": 171,
+      "dexNumberFormatted": "#0171",
+      "name": "Lanturn",
+      "form": null,
+      "displayName": "Lanturn",
+      "slug": "lanturn",
+      "detailUrl": "https://pokemondb.net/pokedex/lanturn",
+      "types": [
+        "Water",
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/171.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/lanturn.avif",
+      "stats": {
+        "total": 460,
+        "hp": 125,
+        "attack": 58,
+        "defense": 58,
+        "specialAttack": 76,
+        "specialDefense": 76,
+        "speed": 67
+      }
+    },
+    {
+      "dexNumber": 172,
+      "dexNumberFormatted": "#0172",
+      "name": "Pichu",
+      "form": null,
+      "displayName": "Pichu",
+      "slug": "pichu",
+      "detailUrl": "https://pokemondb.net/pokedex/pichu",
+      "types": [
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/172.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/pichu.avif",
+      "stats": {
+        "total": 205,
+        "hp": 20,
+        "attack": 40,
+        "defense": 15,
+        "specialAttack": 35,
+        "specialDefense": 35,
+        "speed": 60
+      }
+    },
+    {
+      "dexNumber": 173,
+      "dexNumberFormatted": "#0173",
+      "name": "Cleffa",
+      "form": null,
+      "displayName": "Cleffa",
+      "slug": "cleffa",
+      "detailUrl": "https://pokemondb.net/pokedex/cleffa",
+      "types": [
+        "Fairy"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/173.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/cleffa.avif",
+      "stats": {
+        "total": 218,
+        "hp": 50,
+        "attack": 25,
+        "defense": 28,
+        "specialAttack": 45,
+        "specialDefense": 55,
+        "speed": 15
+      }
+    },
+    {
+      "dexNumber": 174,
+      "dexNumberFormatted": "#0174",
+      "name": "Igglybuff",
+      "form": null,
+      "displayName": "Igglybuff",
+      "slug": "igglybuff",
+      "detailUrl": "https://pokemondb.net/pokedex/igglybuff",
+      "types": [
+        "Normal",
+        "Fairy"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/174.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/igglybuff.avif",
+      "stats": {
+        "total": 210,
+        "hp": 90,
+        "attack": 30,
+        "defense": 15,
+        "specialAttack": 40,
+        "specialDefense": 20,
+        "speed": 15
+      }
+    },
+    {
+      "dexNumber": 175,
+      "dexNumberFormatted": "#0175",
+      "name": "Togepi",
+      "form": null,
+      "displayName": "Togepi",
+      "slug": "togepi",
+      "detailUrl": "https://pokemondb.net/pokedex/togepi",
+      "types": [
+        "Fairy"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/175.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/togepi.avif",
+      "stats": {
+        "total": 245,
+        "hp": 35,
+        "attack": 20,
+        "defense": 65,
+        "specialAttack": 40,
+        "specialDefense": 65,
+        "speed": 20
+      }
+    },
+    {
+      "dexNumber": 176,
+      "dexNumberFormatted": "#0176",
+      "name": "Togetic",
+      "form": null,
+      "displayName": "Togetic",
+      "slug": "togetic",
+      "detailUrl": "https://pokemondb.net/pokedex/togetic",
+      "types": [
+        "Fairy",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/176.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/togetic.avif",
+      "stats": {
+        "total": 405,
+        "hp": 55,
+        "attack": 40,
+        "defense": 85,
+        "specialAttack": 80,
+        "specialDefense": 105,
+        "speed": 40
+      }
+    },
+    {
+      "dexNumber": 177,
+      "dexNumberFormatted": "#0177",
+      "name": "Natu",
+      "form": null,
+      "displayName": "Natu",
+      "slug": "natu",
+      "detailUrl": "https://pokemondb.net/pokedex/natu",
+      "types": [
+        "Psychic",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/177.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/natu.avif",
+      "stats": {
+        "total": 320,
+        "hp": 40,
+        "attack": 50,
+        "defense": 45,
+        "specialAttack": 70,
+        "specialDefense": 45,
+        "speed": 70
+      }
+    },
+    {
+      "dexNumber": 178,
+      "dexNumberFormatted": "#0178",
+      "name": "Xatu",
+      "form": null,
+      "displayName": "Xatu",
+      "slug": "xatu",
+      "detailUrl": "https://pokemondb.net/pokedex/xatu",
+      "types": [
+        "Psychic",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/178.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/xatu.avif",
+      "stats": {
+        "total": 470,
+        "hp": 65,
+        "attack": 75,
+        "defense": 70,
+        "specialAttack": 95,
+        "specialDefense": 70,
+        "speed": 95
+      }
+    },
+    {
+      "dexNumber": 179,
+      "dexNumberFormatted": "#0179",
+      "name": "Mareep",
+      "form": null,
+      "displayName": "Mareep",
+      "slug": "mareep",
+      "detailUrl": "https://pokemondb.net/pokedex/mareep",
+      "types": [
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/179.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/mareep.avif",
+      "stats": {
+        "total": 280,
+        "hp": 55,
+        "attack": 40,
+        "defense": 40,
+        "specialAttack": 65,
+        "specialDefense": 45,
+        "speed": 35
+      }
+    },
+    {
+      "dexNumber": 180,
+      "dexNumberFormatted": "#0180",
+      "name": "Flaaffy",
+      "form": null,
+      "displayName": "Flaaffy",
+      "slug": "flaaffy",
+      "detailUrl": "https://pokemondb.net/pokedex/flaaffy",
+      "types": [
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/180.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/flaaffy.avif",
+      "stats": {
+        "total": 365,
+        "hp": 70,
+        "attack": 55,
+        "defense": 55,
+        "specialAttack": 80,
+        "specialDefense": 60,
+        "speed": 45
+      }
+    },
+    {
+      "dexNumber": 181,
+      "dexNumberFormatted": "#0181",
+      "name": "Ampharos",
+      "form": null,
+      "displayName": "Ampharos",
+      "slug": "ampharos",
+      "detailUrl": "https://pokemondb.net/pokedex/ampharos",
+      "types": [
+        "Electric"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/181.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/ampharos.avif",
+      "stats": {
+        "total": 510,
+        "hp": 90,
+        "attack": 75,
+        "defense": 85,
+        "specialAttack": 115,
+        "specialDefense": 90,
+        "speed": 55
+      }
+    },
+    {
+      "dexNumber": 181,
+      "dexNumberFormatted": "#0181",
+      "name": "Ampharos",
+      "form": "Mega Ampharos",
+      "displayName": "Ampharos (Mega Ampharos)",
+      "slug": "ampharos",
+      "detailUrl": "https://pokemondb.net/pokedex/ampharos",
+      "types": [
+        "Electric",
+        "Dragon"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/181-Mega.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/ampharos-mega.avif",
+      "stats": {
+        "total": 610,
+        "hp": 90,
+        "attack": 95,
+        "defense": 105,
+        "specialAttack": 165,
+        "specialDefense": 110,
+        "speed": 45
+      }
+    },
+    {
+      "dexNumber": 182,
+      "dexNumberFormatted": "#0182",
+      "name": "Bellossom",
+      "form": null,
+      "displayName": "Bellossom",
+      "slug": "bellossom",
+      "detailUrl": "https://pokemondb.net/pokedex/bellossom",
+      "types": [
+        "Grass"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/182.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/bellossom.avif",
+      "stats": {
+        "total": 490,
+        "hp": 75,
+        "attack": 80,
+        "defense": 95,
+        "specialAttack": 90,
+        "specialDefense": 100,
+        "speed": 50
+      }
+    },
+    {
+      "dexNumber": 183,
+      "dexNumberFormatted": "#0183",
+      "name": "Marill",
+      "form": null,
+      "displayName": "Marill",
+      "slug": "marill",
+      "detailUrl": "https://pokemondb.net/pokedex/marill",
+      "types": [
+        "Water",
+        "Fairy"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/183.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/marill.avif",
+      "stats": {
+        "total": 250,
+        "hp": 70,
+        "attack": 20,
+        "defense": 50,
+        "specialAttack": 20,
+        "specialDefense": 50,
+        "speed": 40
+      }
+    },
+    {
+      "dexNumber": 184,
+      "dexNumberFormatted": "#0184",
+      "name": "Azumarill",
+      "form": null,
+      "displayName": "Azumarill",
+      "slug": "azumarill",
+      "detailUrl": "https://pokemondb.net/pokedex/azumarill",
+      "types": [
+        "Water",
+        "Fairy"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/184.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/azumarill.avif",
+      "stats": {
+        "total": 420,
+        "hp": 100,
+        "attack": 50,
+        "defense": 80,
+        "specialAttack": 60,
+        "specialDefense": 80,
+        "speed": 50
+      }
+    },
+    {
+      "dexNumber": 185,
+      "dexNumberFormatted": "#0185",
+      "name": "Sudowoodo",
+      "form": null,
+      "displayName": "Sudowoodo",
+      "slug": "sudowoodo",
+      "detailUrl": "https://pokemondb.net/pokedex/sudowoodo",
+      "types": [
+        "Rock"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/185.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/sudowoodo.avif",
+      "stats": {
+        "total": 410,
+        "hp": 70,
+        "attack": 100,
+        "defense": 115,
+        "specialAttack": 30,
+        "specialDefense": 65,
+        "speed": 30
+      }
+    },
+    {
+      "dexNumber": 186,
+      "dexNumberFormatted": "#0186",
+      "name": "Politoed",
+      "form": null,
+      "displayName": "Politoed",
+      "slug": "politoed",
+      "detailUrl": "https://pokemondb.net/pokedex/politoed",
+      "types": [
+        "Water"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/186.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/politoed.avif",
+      "stats": {
+        "total": 500,
+        "hp": 90,
+        "attack": 75,
+        "defense": 75,
+        "specialAttack": 90,
+        "specialDefense": 100,
+        "speed": 70
+      }
+    },
+    {
+      "dexNumber": 187,
+      "dexNumberFormatted": "#0187",
+      "name": "Hoppip",
+      "form": null,
+      "displayName": "Hoppip",
+      "slug": "hoppip",
+      "detailUrl": "https://pokemondb.net/pokedex/hoppip",
+      "types": [
+        "Grass",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/187.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/hoppip.avif",
+      "stats": {
+        "total": 250,
+        "hp": 35,
+        "attack": 35,
+        "defense": 40,
+        "specialAttack": 35,
+        "specialDefense": 55,
+        "speed": 50
+      }
+    },
+    {
+      "dexNumber": 188,
+      "dexNumberFormatted": "#0188",
+      "name": "Skiploom",
+      "form": null,
+      "displayName": "Skiploom",
+      "slug": "skiploom",
+      "detailUrl": "https://pokemondb.net/pokedex/skiploom",
+      "types": [
+        "Grass",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/188.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/skiploom.avif",
+      "stats": {
+        "total": 340,
+        "hp": 55,
+        "attack": 45,
+        "defense": 50,
+        "specialAttack": 45,
+        "specialDefense": 65,
+        "speed": 80
+      }
+    },
+    {
+      "dexNumber": 189,
+      "dexNumberFormatted": "#0189",
+      "name": "Jumpluff",
+      "form": null,
+      "displayName": "Jumpluff",
+      "slug": "jumpluff",
+      "detailUrl": "https://pokemondb.net/pokedex/jumpluff",
+      "types": [
+        "Grass",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/189.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/jumpluff.avif",
+      "stats": {
+        "total": 460,
+        "hp": 75,
+        "attack": 55,
+        "defense": 70,
+        "specialAttack": 55,
+        "specialDefense": 95,
+        "speed": 110
+      }
+    },
+    {
+      "dexNumber": 190,
+      "dexNumberFormatted": "#0190",
+      "name": "Aipom",
+      "form": null,
+      "displayName": "Aipom",
+      "slug": "aipom",
+      "detailUrl": "https://pokemondb.net/pokedex/aipom",
+      "types": [
+        "Normal"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/190.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/aipom.avif",
+      "stats": {
+        "total": 360,
+        "hp": 55,
+        "attack": 70,
+        "defense": 55,
+        "specialAttack": 40,
+        "specialDefense": 55,
+        "speed": 85
+      }
+    },
+    {
+      "dexNumber": 191,
+      "dexNumberFormatted": "#0191",
+      "name": "Sunkern",
+      "form": null,
+      "displayName": "Sunkern",
+      "slug": "sunkern",
+      "detailUrl": "https://pokemondb.net/pokedex/sunkern",
+      "types": [
+        "Grass"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/191.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/sunkern.avif",
+      "stats": {
+        "total": 180,
+        "hp": 30,
+        "attack": 30,
+        "defense": 30,
+        "specialAttack": 30,
+        "specialDefense": 30,
+        "speed": 30
+      }
+    },
+    {
+      "dexNumber": 192,
+      "dexNumberFormatted": "#0192",
+      "name": "Sunflora",
+      "form": null,
+      "displayName": "Sunflora",
+      "slug": "sunflora",
+      "detailUrl": "https://pokemondb.net/pokedex/sunflora",
+      "types": [
+        "Grass"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/192.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/sunflora.avif",
+      "stats": {
+        "total": 425,
+        "hp": 75,
+        "attack": 75,
+        "defense": 55,
+        "specialAttack": 105,
+        "specialDefense": 85,
+        "speed": 30
+      }
+    },
+    {
+      "dexNumber": 193,
+      "dexNumberFormatted": "#0193",
+      "name": "Yanma",
+      "form": null,
+      "displayName": "Yanma",
+      "slug": "yanma",
+      "detailUrl": "https://pokemondb.net/pokedex/yanma",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/HybridShivam/Pokemon/master/assets/images/193.png",
+      "imageAvifUrl": "https://img.pokemondb.net/sprites/scarlet-violet/icon/avif/yanma.avif",
+      "stats": {
+        "total": 390,
+        "hp": 65,
+        "attack": 65,
+        "defense": 45,
+        "specialAttack": 75,
+        "specialDefense": 45,
+        "speed": 95
+      }
+    }
+  ],
+  "cacheInfo": {
+    "cached": false,
+    "cachedAt": "2026-04-10T11:12:59.727Z",
+    "ttlSeconds": 604800
+  }
+}
